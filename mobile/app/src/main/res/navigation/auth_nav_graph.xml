@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/auth_nav_graph"
+    app:startDestination="@id/loginFragment">
+
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.lifelink.app.features.authentication.LoginFragment"
+        android:label="LoginFragment"
+        tools:layout="@layout/fragment_login">
+        <action
+            android:id="@+id/action_loginFragment_to_donorSignupFragment"
+            app:destination="@id/donorSignupFragment" />
+        <action
+            android:id="@+id/action_loginFragment_to_hospitalSignupFragment"
+            app:destination="@id/hospitalSignupFragment" />
+        <action
+            android:id="@+id/action_loginFragment_to_forgotPasswordFragment"
+            app:destination="@id/forgotPasswordFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@id/donorSignupFragment"
+        android:name="com.lifelink.app.features.authentication.DonorSignupFragment"
+        android:label="DonorSignupFragment"
+        tools:layout="@layout/fragment_signup_donor" />
+
+    <fragment
+        android:id="@id/hospitalSignupFragment"
+        android:name="com.lifelink.app.features.authentication.HospitalSignupFragment"
+        android:label="HospitalSignupFragment"
+        tools:layout="@layout/fragment_signup_hospital" />
+
+    <fragment
+        android:id="@id/forgotPasswordFragment"
+        android:name="com.lifelink.app.features.authentication.ForgotPasswordFragment"
+        android:label="ForgotPasswordFragment"
+        tools:layout="@layout/fragment_forgot_password" />
+
+    <fragment
+        android:id="@+id/authRedirectFragment"
+        android:name="com.lifelink.app.features.authentication.AuthRedirectFragment"
+        android:label="AuthRedirectFragment" />
+
+</navigation>

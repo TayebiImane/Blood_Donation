@@ -1,0 +1,142 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ---------------------< org.example:annonceService >---------------------
+[INFO] Building annonceService 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:4.0.0:run (default-cli) > test-compile @ annonceService >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ annonceService ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ annonceService ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ annonceService ---
+[INFO] skip non existing resourceDirectory D:\Lifelink\blood-donaiton\backend\annonceService\annonceService\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ annonceService ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] <<< spring-boot:4.0.0:run (default-cli) < test-compile @ annonceService <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:4.0.0:run (default-cli) @ annonceService ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.0.0)
+
+2026-01-13T06:57:00.381+01:00  INFO 7964 --- [annonceService] [           main] o.e.a.AnnonceServiceApplication          : Starting AnnonceServiceApplication using Java 17.0.12 with PID 7964 (D:\Lifelink\blood-donaiton\backend\annonceService\annonceService\target\classes started by HP in D:\Lifelink\blood-donaiton\backend\annonceService\annonceService)
+2026-01-13T06:57:00.395+01:00  INFO 7964 --- [annonceService] [           main] o.e.a.AnnonceServiceApplication          : No active profile set, falling back to 1 default profile: "default"
+2026-01-13T06:57:03.307+01:00  INFO 7964 --- [annonceService] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-01-13T06:57:03.975+01:00  INFO 7964 --- [annonceService] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 641 ms. Found 1 JPA repository interface.
+2026-01-13T06:57:05.061+01:00  INFO 7964 --- [annonceService] [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=edb1070b-644b-3869-b2c6-30a24553b899
+2026-01-13T06:57:07.022+01:00  INFO 7964 --- [annonceService] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 9094 (http)
+2026-01-13T06:57:07.058+01:00  INFO 7964 --- [annonceService] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-01-13T06:57:07.058+01:00  INFO 7964 --- [annonceService] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.14]
+2026-01-13T06:57:07.345+01:00  INFO 7964 --- [annonceService] [           main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 6737 ms
+2026-01-13T06:57:08.155+01:00  INFO 7964 --- [annonceService] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-01-13T06:57:08.382+01:00  INFO 7964 --- [annonceService] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 7.1.8.Final
+2026-01-13T06:57:10.453+01:00  INFO 7964 --- [annonceService] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-01-13T06:57:10.581+01:00  INFO 7964 --- [annonceService] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-01-13T06:57:11.797+01:00  INFO 7964 --- [annonceService] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@568c9ee1
+2026-01-13T06:57:11.802+01:00  INFO 7964 --- [annonceService] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-01-13T06:57:11.969+01:00  WARN 7964 --- [annonceService] [           main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-01-13T06:57:12.033+01:00  INFO 7964 --- [annonceService] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/annonce_db?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.44
+	Default catalog/schema: annonce_db/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DatasourceConnectionProviderImpl
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-01-13T06:57:12.581+01:00  WARN 7964 --- [annonceService] [           main] org.hibernate.orm.deprecation            : HHH90000033: Encountered use of deprecated annotation [interface jakarta.persistence.Temporal] at org.example.annonceservice.Entity.Annonce.deadline.
+2026-01-13T06:57:12.585+01:00  WARN 7964 --- [annonceService] [           main] org.hibernate.orm.deprecation            : HHH90000033: Encountered use of deprecated annotation [interface jakarta.persistence.Temporal] at org.example.annonceservice.Entity.Annonce.requestDate.
+2026-01-13T06:57:15.459+01:00  INFO 7964 --- [annonceService] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-01-13T06:57:15.777+01:00  INFO 7964 --- [annonceService] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-01-13T06:57:16.127+01:00  INFO 7964 --- [annonceService] [           main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-01-13T06:57:16.862+01:00  WARN 7964 --- [annonceService] [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-01-13T06:57:19.617+01:00  INFO 7964 --- [annonceService] [           main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestClient.
+2026-01-13T06:57:19.704+01:00  WARN 7964 --- [annonceService] [           main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-01-13T06:57:19.804+01:00  INFO 7964 --- [annonceService] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 9094 (http) with context path '/'
+2026-01-13T06:57:20.283+01:00  INFO 7964 --- [annonceService] [           main] o.e.a.AnnonceServiceApplication          : Started AnnonceServiceApplication in 22.936 seconds (process running for 28.346)
+2026-01-13T07:11:27.857+01:00  INFO 7964 --- [annonceService] [nio-9094-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-01-13T07:11:27.869+01:00  INFO 7964 --- [annonceService] [nio-9094-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-01-13T07:11:27.934+01:00  INFO 7964 --- [annonceService] [nio-9094-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 63 ms
+2026-01-13T07:11:28.162+01:00  INFO 7964 --- [annonceService] [nio-9094-exec-1] o.e.a.Controller.AnnonceController       : Requête GET /api/annonces - liste des annonces
+2026-01-13T07:11:28.163+01:00  INFO 7964 --- [annonceService] [nio-9094-exec-1] o.e.a.Service.AnnonceService             : Récupération de toutes les annonces
+Hibernate: select a1_0.id,a1_0.blood_type,a1_0.deadline,a1_0.description,a1_0.hospital_id,a1_0.location_id,a1_0.quantity,a1_0.request_date,a1_0.status,a1_0.urgent_level,a1_0.user_id from post_annonce a1_0
+2026-01-13T07:11:29.006+01:00  INFO 7964 --- [annonceService] [nio-9094-exec-1] o.e.a.Service.AnnonceService             : Récupération réussie de 10 annonces
+2026-01-13T07:11:34.763+01:00  WARN 7964 --- [annonceService] [nio-9094-exec-1] o.e.a.Service.AnnonceService             : Impossible de récupérer l'hôpital 0
+2026-01-13T07:14:55.008+01:00  INFO 7964 --- [annonceService] [nio-9094-exec-3] o.e.a.Controller.AnnonceController       : Requête GET /api/annonces - liste des annonces
+2026-01-13T07:14:55.009+01:00  INFO 7964 --- [annonceService] [nio-9094-exec-3] o.e.a.Service.AnnonceService             : Récupération de toutes les annonces
+Hibernate: select a1_0.id,a1_0.blood_type,a1_0.deadline,a1_0.description,a1_0.hospital_id,a1_0.location_id,a1_0.quantity,a1_0.request_date,a1_0.status,a1_0.urgent_level,a1_0.user_id from post_annonce a1_0
+2026-01-13T07:14:55.085+01:00  INFO 7964 --- [annonceService] [nio-9094-exec-3] o.e.a.Service.AnnonceService             : Récupération réussie de 10 annonces
+2026-01-13T07:14:56.437+01:00  WARN 7964 --- [annonceService] [nio-9094-exec-3] o.e.a.Service.AnnonceService             : Impossible de récupérer l'hôpital 0
+2026-01-13T07:16:18.565+01:00  INFO 7964 --- [annonceService] [nio-9094-exec-6] o.e.a.Controller.AnnonceController       : Requête GET /api/annonces - liste des annonces
+2026-01-13T07:16:18.566+01:00  INFO 7964 --- [annonceService] [nio-9094-exec-6] o.e.a.Service.AnnonceService             : Récupération de toutes les annonces
+Hibernate: select a1_0.id,a1_0.blood_type,a1_0.deadline,a1_0.description,a1_0.hospital_id,a1_0.location_id,a1_0.quantity,a1_0.request_date,a1_0.status,a1_0.urgent_level,a1_0.user_id from post_annonce a1_0
+2026-01-13T07:16:18.620+01:00  INFO 7964 --- [annonceService] [nio-9094-exec-6] o.e.a.Service.AnnonceService             : Récupération réussie de 10 annonces
+2026-01-13T07:16:19.601+01:00  WARN 7964 --- [annonceService] [nio-9094-exec-6] o.e.a.Service.AnnonceService             : Impossible de récupérer l'hôpital 0
+2026-01-13T07:18:49.451+01:00  INFO 7964 --- [annonceService] [nio-9094-exec-7] o.e.a.Controller.AnnonceController       : Requête GET /api/annonces - liste des annonces
+2026-01-13T07:18:49.452+01:00  INFO 7964 --- [annonceService] [nio-9094-exec-7] o.e.a.Service.AnnonceService             : Récupération de toutes les annonces
+Hibernate: select a1_0.id,a1_0.blood_type,a1_0.deadline,a1_0.description,a1_0.hospital_id,a1_0.location_id,a1_0.quantity,a1_0.request_date,a1_0.status,a1_0.urgent_level,a1_0.user_id from post_annonce a1_0
+2026-01-13T07:18:49.515+01:00  INFO 7964 --- [annonceService] [nio-9094-exec-7] o.e.a.Service.AnnonceService             : Récupération réussie de 10 annonces
+2026-01-13T07:18:50.858+01:00  WARN 7964 --- [annonceService] [nio-9094-exec-7] o.e.a.Service.AnnonceService             : Impossible de récupérer l'hôpital 0
+2026-01-13T07:19:43.570+01:00  INFO 7964 --- [annonceService] [nio-9094-exec-8] o.e.a.Controller.AnnonceController       : Requête GET /api/annonces - liste des annonces par hospital 1
+2026-01-13T07:19:43.570+01:00  INFO 7964 --- [annonceService] [nio-9094-exec-9] o.e.a.Controller.AnnonceController       : Requête GET /api/annonces - liste des annonces par hospital 1
+2026-01-13T07:19:43.571+01:00  INFO 7964 --- [annonceService] [nio-9094-exec-8] o.e.a.Service.AnnonceService             : Récupération de toutes les annonces pour l'hospital 1
+2026-01-13T07:19:43.571+01:00  INFO 7964 --- [annonceService] [nio-9094-exec-9] o.e.a.Service.AnnonceService             : Récupération de toutes les annonces pour l'hospital 1
+Hibernate: select a1_0.id,a1_0.blood_type,a1_0.deadline,a1_0.description,a1_0.hospital_id,a1_0.location_id,a1_0.quantity,a1_0.request_date,a1_0.status,a1_0.urgent_level,a1_0.user_id from post_annonce a1_0 where a1_0.hospital_id=?
+Hibernate: select a1_0.id,a1_0.blood_type,a1_0.deadline,a1_0.description,a1_0.hospital_id,a1_0.location_id,a1_0.quantity,a1_0.request_date,a1_0.status,a1_0.urgent_level,a1_0.user_id from post_annonce a1_0 where a1_0.hospital_id=?
+2026-01-13T07:19:44.676+01:00  INFO 7964 --- [annonceService] [nio-9094-exec-9] o.e.a.Service.AnnonceService             : Récupération réussie de 4 annonces
+2026-01-13T07:19:44.676+01:00  INFO 7964 --- [annonceService] [nio-9094-exec-8] o.e.a.Service.AnnonceService             : Récupération réussie de 4 annonces
+2026-01-13T07:19:47.722+01:00  INFO 7964 --- [annonceService] [io-9094-exec-10] o.e.a.Controller.AnnonceController       : Requête GET /api/annonces/2 - détail annonce
+2026-01-13T07:19:47.722+01:00  INFO 7964 --- [annonceService] [io-9094-exec-10] o.e.a.Service.AnnonceService             : Récupération de l'annonce ID 2
+Hibernate: select a1_0.id,a1_0.blood_type,a1_0.deadline,a1_0.description,a1_0.hospital_id,a1_0.location_id,a1_0.quantity,a1_0.request_date,a1_0.status,a1_0.urgent_level,a1_0.user_id from post_annonce a1_0 where a1_0.id=?
+2026-01-13T07:19:47.949+01:00  INFO 7964 --- [annonceService] [nio-9094-exec-1] o.e.a.Controller.AnnonceController       : Requête GET /api/annonces/1 - détail annonce
+2026-01-13T07:19:47.950+01:00  INFO 7964 --- [annonceService] [nio-9094-exec-1] o.e.a.Service.AnnonceService             : Récupération de l'annonce ID 1
+Hibernate: select a1_0.id,a1_0.blood_type,a1_0.deadline,a1_0.description,a1_0.hospital_id,a1_0.location_id,a1_0.quantity,a1_0.request_date,a1_0.status,a1_0.urgent_level,a1_0.user_id from post_annonce a1_0 where a1_0.id=?
+2026-01-13T07:19:47.977+01:00  WARN 7964 --- [annonceService] [nio-9094-exec-1] o.e.a.Exception.GlobalExceptionHandler   : Ressource non trouvée: Annonce non trouvée avec id: 1
+2026-01-13T07:19:48.045+01:00  INFO 7964 --- [annonceService] [nio-9094-exec-2] o.e.a.Controller.AnnonceController       : Requête GET /api/annonces/9 - détail annonce
+2026-01-13T07:19:48.046+01:00  INFO 7964 --- [annonceService] [nio-9094-exec-2] o.e.a.Service.AnnonceService             : Récupération de l'annonce ID 9
+Hibernate: select a1_0.id,a1_0.blood_type,a1_0.deadline,a1_0.description,a1_0.hospital_id,a1_0.location_id,a1_0.quantity,a1_0.request_date,a1_0.status,a1_0.urgent_level,a1_0.user_id from post_annonce a1_0 where a1_0.id=?
+2026-01-13T07:19:48.200+01:00  INFO 7964 --- [annonceService] [nio-9094-exec-3] o.e.a.Controller.AnnonceController       : Requête GET /api/annonces/1 - détail annonce
+2026-01-13T07:19:48.201+01:00  INFO 7964 --- [annonceService] [nio-9094-exec-3] o.e.a.Service.AnnonceService             : Récupération de l'annonce ID 1
+Hibernate: select a1_0.id,a1_0.blood_type,a1_0.deadline,a1_0.description,a1_0.hospital_id,a1_0.location_id,a1_0.quantity,a1_0.request_date,a1_0.status,a1_0.urgent_level,a1_0.user_id from post_annonce a1_0 where a1_0.id=?
+2026-01-13T07:19:48.224+01:00  WARN 7964 --- [annonceService] [nio-9094-exec-3] o.e.a.Exception.GlobalExceptionHandler   : Ressource non trouvée: Annonce non trouvée avec id: 1
+2026-01-13T07:19:48.277+01:00  INFO 7964 --- [annonceService] [nio-9094-exec-4] o.e.a.Controller.AnnonceController       : Requête GET /api/annonces/1 - détail annonce
+2026-01-13T07:19:48.278+01:00  INFO 7964 --- [annonceService] [nio-9094-exec-4] o.e.a.Service.AnnonceService             : Récupération de l'annonce ID 1
+Hibernate: select a1_0.id,a1_0.blood_type,a1_0.deadline,a1_0.description,a1_0.hospital_id,a1_0.location_id,a1_0.quantity,a1_0.request_date,a1_0.status,a1_0.urgent_level,a1_0.user_id from post_annonce a1_0 where a1_0.id=?
+2026-01-13T07:19:48.298+01:00  WARN 7964 --- [annonceService] [nio-9094-exec-4] o.e.a.Exception.GlobalExceptionHandler   : Ressource non trouvée: Annonce non trouvée avec id: 1
+2026-01-13T07:19:52.220+01:00  INFO 7964 --- [annonceService] [nio-9094-exec-6] o.e.a.Controller.AnnonceController       : Requête GET /api/annonces/2 - détail annonce
+2026-01-13T07:19:52.220+01:00  INFO 7964 --- [annonceService] [nio-9094-exec-6] o.e.a.Service.AnnonceService             : Récupération de l'annonce ID 2
+Hibernate: select a1_0.id,a1_0.blood_type,a1_0.deadline,a1_0.description,a1_0.hospital_id,a1_0.location_id,a1_0.quantity,a1_0.request_date,a1_0.status,a1_0.urgent_level,a1_0.user_id from post_annonce a1_0 where a1_0.id=?
+2026-01-13T07:19:52.493+01:00  INFO 7964 --- [annonceService] [nio-9094-exec-5] o.e.a.Controller.AnnonceController       : Requête GET /api/annonces/1 - détail annonce
+2026-01-13T07:19:52.494+01:00  INFO 7964 --- [annonceService] [nio-9094-exec-5] o.e.a.Service.AnnonceService             : Récupération de l'annonce ID 1
+Hibernate: select a1_0.id,a1_0.blood_type,a1_0.deadline,a1_0.description,a1_0.hospital_id,a1_0.location_id,a1_0.quantity,a1_0.request_date,a1_0.status,a1_0.urgent_level,a1_0.user_id from post_annonce a1_0 where a1_0.id=?
+2026-01-13T07:19:52.526+01:00  WARN 7964 --- [annonceService] [nio-9094-exec-5] o.e.a.Exception.GlobalExceptionHandler   : Ressource non trouvée: Annonce non trouvée avec id: 1
+2026-01-13T07:19:52.685+01:00  INFO 7964 --- [annonceService] [nio-9094-exec-7] o.e.a.Controller.AnnonceController       : Requête GET /api/annonces/9 - détail annonce
+2026-01-13T07:19:52.686+01:00  INFO 7964 --- [annonceService] [nio-9094-exec-7] o.e.a.Service.AnnonceService             : Récupération de l'annonce ID 9
+Hibernate: select a1_0.id,a1_0.blood_type,a1_0.deadline,a1_0.description,a1_0.hospital_id,a1_0.location_id,a1_0.quantity,a1_0.request_date,a1_0.status,a1_0.urgent_level,a1_0.user_id from post_annonce a1_0 where a1_0.id=?
+2026-01-13T07:19:53.045+01:00  INFO 7964 --- [annonceService] [nio-9094-exec-9] o.e.a.Controller.AnnonceController       : Requête GET /api/annonces/1 - détail annonce
+2026-01-13T07:19:53.045+01:00  INFO 7964 --- [annonceService] [nio-9094-exec-9] o.e.a.Service.AnnonceService             : Récupération de l'annonce ID 1
+Hibernate: select a1_0.id,a1_0.blood_type,a1_0.deadline,a1_0.description,a1_0.hospital_id,a1_0.location_id,a1_0.quantity,a1_0.request_date,a1_0.status,a1_0.urgent_level,a1_0.user_id from post_annonce a1_0 where a1_0.id=?
+2026-01-13T07:19:53.091+01:00  WARN 7964 --- [annonceService] [nio-9094-exec-9] o.e.a.Exception.GlobalExceptionHandler   : Ressource non trouvée: Annonce non trouvée avec id: 1
+2026-01-13T07:19:53.246+01:00  INFO 7964 --- [annonceService] [nio-9094-exec-8] o.e.a.Controller.AnnonceController       : Requête GET /api/annonces/1 - détail annonce
+2026-01-13T07:19:53.247+01:00  INFO 7964 --- [annonceService] [nio-9094-exec-8] o.e.a.Service.AnnonceService             : Récupération de l'annonce ID 1
+Hibernate: select a1_0.id,a1_0.blood_type,a1_0.deadline,a1_0.description,a1_0.hospital_id,a1_0.location_id,a1_0.quantity,a1_0.request_date,a1_0.status,a1_0.urgent_level,a1_0.user_id from post_annonce a1_0 where a1_0.id=?
+2026-01-13T07:19:53.286+01:00  WARN 7964 --- [annonceService] [nio-9094-exec-8] o.e.a.Exception.GlobalExceptionHandler   : Ressource non trouvée: Annonce non trouvée avec id: 1

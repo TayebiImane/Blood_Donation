@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Page d'accueil -->
+    <item
+        android:id="@+id/navigation_home"
+        android:icon="@drawable/ic_home"
+        android:title="Home"/>
+
+    <!-- Dashboard existant -->
+    <item
+        android:id="@+id/navigation_dashboard"
+        android:icon="@drawable/ic_dashboard"
+        android:title="Dashboard"/>
+
+    <!-- Créer une publication hospitalière -->
+    <item
+        android:id="@+id/createHospitalRequestFragment"
+        android:icon="@drawable/ic_heart_white"
+        android:title="Create Post"/>
+
+    <!-- Profil -->
+    <item
+        android:id="@+id/navigation_profile"
+        android:icon="@drawable/ic_profile"
+        android:title="Profile"/>
+
+    <!-- Chat -->
+    <item
+        android:id="@+id/navigation_chat"
+        android:icon="@drawable/ic_chat"
+        android:title="Chat"/>
+
+</menu>

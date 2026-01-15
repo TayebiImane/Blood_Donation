@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/public_nav_graph"
+    app:startDestination="@id/navigation_home">
+
+    <fragment
+        android:id="@id/navigation_home"
+        android:name="com.lifelink.app.features.main.HomeFragment"
+        android:label="fragment_home"
+        tools:layout="@layout/fragment_home" >
+        <action
+            android:id="@+id/action_homeFragment_to_requestDetailFragment"
+            app:destination="@id/requestDetailFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_requestFeedFragment"
+            app:destination="@id/navigation_search" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_search"
+        android:name="com.lifelink.app.features.main.RequestFeedFragment"
+        android:label="fragment_request_feed"
+        tools:layout="@layout/fragment_request_feed" >
+        <action
+            android:id="@+id/action_requestFeedFragment_to_requestDetailFragment"
+            app:destination="@id/requestDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/requestDetailFragment"
+        android:name="com.lifelink.app.features.main.RequestDetailFragment"
+        android:label="fragment_request_detail"
+        tools:layout="@layout/fragment_request_detail" >
+        <argument
+            android:name="request"
+            app:argType="com.lifelink.app.models.BloodRequest" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/hospitalMapFragment"
+        android:name="com.lifelink.app.features.maps.HospitalMapFragment"
+        android:label="fragment_hospital_map"
+        tools:layout="@layout/fragment_hospital_map" />
+
+</navigation>

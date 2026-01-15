@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "951958986638",
+    "project_id": "lifelink-c7412",
+    "storage_bucket": "lifelink-c7412.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:951958986638:android:c364902389aa883eca0edf",
+        "android_client_info": {
+          "package_name": "com.lifelink.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAKHcF8Qb2mG1Ki6SxLMe545jfL5aoiA_8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

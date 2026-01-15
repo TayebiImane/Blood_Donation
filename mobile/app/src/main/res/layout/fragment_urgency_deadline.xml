@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?attr/colorSurface"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:paddingHorizontal="32dp"
+        android:paddingTop="32dp"
+        android:paddingBottom="48dp"
+        tools:context=".features.donor.requestwizard.UrgencyDeadlineFragment">
+
+        <ImageView
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:layout_marginBottom="24dp"
+            android:src="@drawable/ic_clock_time"
+            app:tint="@color/primary"
+            android:background="@drawable/bg_circle_primary_light"
+            android:padding="32dp"
+            android:contentDescription="@null" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/title_urgency_deadline"
+            android:fontFamily="sans-serif-black"
+            android:textSize="24sp"
+            android:textColor="@color/primary"
+            android:textAlignment="center" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="32dp"
+            android:text="Select how critical the situation is and set a deadline for the request."
+            android:textSize="14sp"
+            android:textColor="?android:attr/textColorSecondary"
+            android:textAlignment="center"
+            android:lineSpacingExtra="4dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/label_urgency_level"
+            android:textSize="14sp"
+            android:textColor="@color/primary"
+            android:layout_marginBottom="12dp"
+            android:gravity="start"/>
+
+        <com.google.android.material.chip.ChipGroup
+            android:id="@+id/chip_group_urgency"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_horizontal"
+            app:chipSpacingHorizontal="12dp"
+            app:selectionRequired="true"
+            app:singleSelection="true">
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chip_low"
+                style="@style/Widget.MaterialComponents.Chip.Choice"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/urgency_low"
+                android:minHeight="48dp"
+                android:textColor="@color/primary"
+                app:chipBackgroundColor="?attr/colorSurface"
+                app:chipStrokeColor="@color/primary"
+                app:chipStrokeWidth="1dp"/>
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chip_medium"
+                style="@style/Widget.MaterialComponents.Chip.Choice"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/urgency_medium"
+                android:minHeight="48dp"
+                android:textColor="@color/primary"
+                app:chipBackgroundColor="?attr/colorSurface"
+                app:chipStrokeColor="@color/primary"
+                app:chipStrokeWidth="1dp"/>
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chip_critical"
+                style="@style/Widget.MaterialComponents.Chip.Choice"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/urgency_critical"
+                android:minHeight="48dp"
+                android:textColor="#D32F2F"
+                app:chipStrokeColor="#D32F2F"
+                app:chipBackgroundColor="?attr/colorSurface"
+                app:chipStrokeWidth="1dp"/>
+        </com.google.android.material.chip.ChipGroup>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:text="Deadline Date"
+            android:textSize="14sp"
+            android:textColor="@color/primary"
+            android:layout_marginBottom="8dp"
+            android:gravity="start"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_deadline"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="@string/button_select_deadline"
+            android:textColor="?android:attr/textColorPrimary"
+            android:textSize="16sp"
+            android:textAlignment="viewStart"
+            app:icon="@drawable/ic_calendar"
+            app:iconTint="@color/primary"
+            app:iconGravity="textStart"
+            app:strokeColor="#BDBDBD"
+            app:cornerRadius="16dp"
+            app:strokeWidth="1dp" />
+
+    </LinearLayout>
+</ScrollView>

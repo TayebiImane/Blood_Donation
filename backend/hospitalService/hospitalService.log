@@ -1,0 +1,409 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ----------------------< com.app:hospitalService >-----------------------
+[INFO] Building hospitalService 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:4.0.0:run (default-cli) > test-compile @ hospitalService >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ hospitalService ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ hospitalService ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ hospitalService ---
+[INFO] skip non existing resourceDirectory D:\Lifelink\blood-donaiton\backend\hospitalService\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ hospitalService ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] <<< spring-boot:4.0.0:run (default-cli) < test-compile @ hospitalService <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:4.0.0:run (default-cli) @ hospitalService ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.0.0)
+
+2026-01-13T06:56:52.493+01:00  INFO 6784 --- [hospitalService] [  restartedMain] c.a.h.HospitalServiceApplication         : Starting HospitalServiceApplication using Java 17.0.12 with PID 6784 (D:\Lifelink\blood-donaiton\backend\hospitalService\target\classes started by HP in D:\Lifelink\blood-donaiton\backend\hospitalService)
+2026-01-13T06:56:52.504+01:00  INFO 6784 --- [hospitalService] [  restartedMain] c.a.h.HospitalServiceApplication         : No active profile set, falling back to 1 default profile: "default"
+2026-01-13T06:56:52.661+01:00  INFO 6784 --- [hospitalService] [  restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-01-13T06:56:52.661+01:00  INFO 6784 --- [hospitalService] [  restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-01-13T06:56:55.460+01:00  INFO 6784 --- [hospitalService] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-01-13T06:56:56.061+01:00  INFO 6784 --- [hospitalService] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 568 ms. Found 1 JPA repository interface.
+2026-01-13T06:56:56.930+01:00  INFO 6784 --- [hospitalService] [  restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=879bd3f6-c5f0-3705-9460-5e6de3b3a15a
+2026-01-13T06:56:58.927+01:00  INFO 6784 --- [hospitalService] [  restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 9093 (http)
+2026-01-13T06:56:58.968+01:00  INFO 6784 --- [hospitalService] [  restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-01-13T06:56:58.969+01:00  INFO 6784 --- [hospitalService] [  restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.14]
+2026-01-13T06:56:59.238+01:00  INFO 6784 --- [hospitalService] [  restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 6573 ms
+2026-01-13T06:57:00.962+01:00  INFO 6784 --- [hospitalService] [  restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-01-13T06:57:01.189+01:00  INFO 6784 --- [hospitalService] [  restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 7.1.8.Final
+2026-01-13T06:57:03.116+01:00  INFO 6784 --- [hospitalService] [  restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-01-13T06:57:03.255+01:00  INFO 6784 --- [hospitalService] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-01-13T06:57:04.586+01:00  INFO 6784 --- [hospitalService] [  restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@16110e7e
+2026-01-13T06:57:04.591+01:00  INFO 6784 --- [hospitalService] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-01-13T06:57:04.793+01:00  WARN 6784 --- [hospitalService] [  restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-01-13T06:57:04.852+01:00  INFO 6784 --- [hospitalService] [  restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/hospital_db?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.44
+	Default catalog/schema: hospital_db/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DatasourceConnectionProviderImpl
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-01-13T06:57:08.048+01:00  INFO 6784 --- [hospitalService] [  restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-01-13T06:57:08.367+01:00  INFO 6784 --- [hospitalService] [  restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-01-13T06:57:08.687+01:00  INFO 6784 --- [hospitalService] [  restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-01-13T06:57:09.089+01:00  WARN 6784 --- [hospitalService] [  restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-01-13T06:57:12.472+01:00  INFO 6784 --- [hospitalService] [  restartedMain] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestClient.
+2026-01-13T06:57:13.146+01:00  WARN 6784 --- [hospitalService] [  restartedMain] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-01-13T06:57:13.308+01:00  INFO 6784 --- [hospitalService] [  restartedMain] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2026-01-13T06:57:13.398+01:00  INFO 6784 --- [hospitalService] [  restartedMain] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2026-01-13T06:57:13.408+01:00  INFO 6784 --- [hospitalService] [  restartedMain] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-01-13T06:57:13.442+01:00  INFO 6784 --- [hospitalService] [  restartedMain] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2026-01-13T06:57:13.442+01:00  INFO 6784 --- [hospitalService] [  restartedMain] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2026-01-13T06:57:13.442+01:00  INFO 6784 --- [hospitalService] [  restartedMain] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2026-01-13T06:57:13.442+01:00  INFO 6784 --- [hospitalService] [  restartedMain] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2026-01-13T06:57:13.442+01:00  INFO 6784 --- [hospitalService] [  restartedMain] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2026-01-13T06:57:13.443+01:00  INFO 6784 --- [hospitalService] [  restartedMain] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2026-01-13T06:57:13.443+01:00  INFO 6784 --- [hospitalService] [  restartedMain] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2026-01-13T06:57:15.530+01:00  INFO 6784 --- [hospitalService] [  restartedMain] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2026-01-13T06:57:15.534+01:00  INFO 6784 --- [hospitalService] [  restartedMain] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2026-01-13T06:57:15.538+01:00  INFO 6784 --- [hospitalService] [  restartedMain] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-01-13T06:57:15.544+01:00  INFO 6784 --- [hospitalService] [  restartedMain] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1768283835541 with initial instances count: 0
+2026-01-13T06:57:15.554+01:00  INFO 6784 --- [hospitalService] [  restartedMain] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application HOSPITALSERVICE with eureka with status UP
+2026-01-13T06:57:15.555+01:00  INFO 6784 --- [hospitalService] [  restartedMain] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1768283835555, current=UP, previous=STARTING]
+2026-01-13T06:57:15.599+01:00  INFO 6784 --- [hospitalService] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_HOSPITALSERVICE/DESKTOP-DPOD7JH:hospitalService:9093: registering service...
+2026-01-13T06:57:15.720+01:00  INFO 6784 --- [hospitalService] [  restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 9093 (http) with context path '/'
+2026-01-13T06:57:15.723+01:00  INFO 6784 --- [hospitalService] [  restartedMain] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 9093
+2026-01-13T06:57:16.391+01:00  INFO 6784 --- [hospitalService] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_HOSPITALSERVICE/DESKTOP-DPOD7JH:hospitalService:9093 - registration status: 204
+2026-01-13T06:57:16.493+01:00  INFO 6784 --- [hospitalService] [  restartedMain] c.a.h.HospitalServiceApplication         : Started HospitalServiceApplication in 26.716 seconds (process running for 31.787)
+2026-01-13T06:57:45.537+01:00  INFO 6784 --- [hospitalService] [reshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2026-01-13T06:57:45.538+01:00  INFO 6784 --- [hospitalService] [reshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2026-01-13T06:57:45.539+01:00  INFO 6784 --- [hospitalService] [reshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2026-01-13T06:57:45.539+01:00  INFO 6784 --- [hospitalService] [reshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2026-01-13T06:57:45.539+01:00  INFO 6784 --- [hospitalService] [reshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2026-01-13T06:57:45.539+01:00  INFO 6784 --- [hospitalService] [reshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Application version is -1: false
+2026-01-13T06:57:45.539+01:00  INFO 6784 --- [hospitalService] [reshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2026-01-13T06:57:45.663+01:00  INFO 6784 --- [hospitalService] [reshExecutor-%d] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2026-01-13T07:02:13.456+01:00  INFO 6784 --- [hospitalService] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-01-13T07:07:13.471+01:00  INFO 6784 --- [hospitalService] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-01-13T07:11:32.278+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-3] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-01-13T07:11:32.278+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-3] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-01-13T07:11:32.296+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-3] o.s.web.servlet.DispatcherServlet        : Completed initialization in 18 ms
+2026-01-13T07:11:32.859+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-3] c.a.h.Controller.HospitalController      : Requête GET /hospital/2 - Récupération de l'hôpital
+2026-01-13T07:11:32.859+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-3] c.a.h.Service.HospitalService            : Récupération de l'hôpital avec l'ID: 2
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0 where h1_0.id=?
+2026-01-13T07:11:33.066+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-3] c.a.h.Service.HospitalService            : Hôpital récupéré avec succès - ID: 2, Nom: CHU Ibn Sina
+2026-01-13T07:11:33.749+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-4] c.a.h.Controller.HospitalController      : Requête GET /hospital/3 - Récupération de l'hôpital
+2026-01-13T07:11:33.750+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-4] c.a.h.Service.HospitalService            : Récupération de l'hôpital avec l'ID: 3
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0 where h1_0.id=?
+2026-01-13T07:11:33.781+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-4] c.a.h.Service.HospitalService            : Hôpital récupéré avec succès - ID: 3, Nom: Hpital Test
+2026-01-13T07:11:33.945+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-7] c.a.h.Controller.HospitalController      : Requête GET /hospital/2 - Récupération de l'hôpital
+2026-01-13T07:11:33.946+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-7] c.a.h.Service.HospitalService            : Récupération de l'hôpital avec l'ID: 2
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0 where h1_0.id=?
+2026-01-13T07:11:33.984+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-7] c.a.h.Service.HospitalService            : Hôpital récupéré avec succès - ID: 2, Nom: CHU Ibn Sina
+2026-01-13T07:11:34.157+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-8] c.a.h.Controller.HospitalController      : Requête GET /hospital/3 - Récupération de l'hôpital
+2026-01-13T07:11:34.159+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-8] c.a.h.Service.HospitalService            : Récupération de l'hôpital avec l'ID: 3
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0 where h1_0.id=?
+2026-01-13T07:11:34.196+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-8] c.a.h.Service.HospitalService            : Hôpital récupéré avec succès - ID: 3, Nom: Hpital Test
+2026-01-13T07:11:34.398+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-1] c.a.h.Controller.HospitalController      : Requête GET /hospital/2 - Récupération de l'hôpital
+2026-01-13T07:11:34.398+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-1] c.a.h.Service.HospitalService            : Récupération de l'hôpital avec l'ID: 2
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0 where h1_0.id=?
+2026-01-13T07:11:34.444+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-1] c.a.h.Service.HospitalService            : Hôpital récupéré avec succès - ID: 2, Nom: CHU Ibn Sina
+2026-01-13T07:11:34.591+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-2] c.a.h.Controller.HospitalController      : Requête GET /hospital/1 - Récupération de l'hôpital
+2026-01-13T07:11:34.592+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-2] c.a.h.Service.HospitalService            : Récupération de l'hôpital avec l'ID: 1
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0 where h1_0.id=?
+2026-01-13T07:11:34.609+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-2] c.a.h.Service.HospitalService            : Hôpital récupéré avec succès - ID: 1, Nom: Hpital Ibn Rochd
+2026-01-13T07:11:34.713+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-5] c.a.h.Controller.HospitalController      : Requête GET /hospital/0 - Récupération de l'hôpital
+2026-01-13T07:11:34.713+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-5] c.a.h.Service.HospitalService            : Récupération de l'hôpital avec l'ID: 0
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0 where h1_0.id=?
+2026-01-13T07:11:34.731+01:00  WARN 6784 --- [hospitalService] [nio-9093-exec-5] c.a.h.Service.HospitalService            : Hôpital non trouvé avec l'ID: 0
+2026-01-13T07:11:34.741+01:00  WARN 6784 --- [hospitalService] [nio-9093-exec-5] c.a.h.Exception.GlobalExceptionHandler   : Ressource non trouvée: Hospital not found with id: 0
+2026-01-13T07:11:34.755+01:00  WARN 6784 --- [hospitalService] [nio-9093-exec-5] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [jakarta.persistence.EntityNotFoundException: Hospital not found with id: 0]
+2026-01-13T07:11:34.804+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-6] c.a.h.Controller.HospitalController      : Requête GET /hospital/1 - Récupération de l'hôpital
+2026-01-13T07:11:34.805+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-6] c.a.h.Service.HospitalService            : Récupération de l'hôpital avec l'ID: 1
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0 where h1_0.id=?
+2026-01-13T07:11:34.820+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-6] c.a.h.Service.HospitalService            : Hôpital récupéré avec succès - ID: 1, Nom: Hpital Ibn Rochd
+2026-01-13T07:11:34.866+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-9] c.a.h.Controller.HospitalController      : Requête GET /hospital/1 - Récupération de l'hôpital
+2026-01-13T07:11:34.867+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-9] c.a.h.Service.HospitalService            : Récupération de l'hôpital avec l'ID: 1
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0 where h1_0.id=?
+2026-01-13T07:11:34.882+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-9] c.a.h.Service.HospitalService            : Hôpital récupéré avec succès - ID: 1, Nom: Hpital Ibn Rochd
+2026-01-13T07:11:34.941+01:00  INFO 6784 --- [hospitalService] [io-9093-exec-10] c.a.h.Controller.HospitalController      : Requête GET /hospital/1 - Récupération de l'hôpital
+2026-01-13T07:11:34.942+01:00  INFO 6784 --- [hospitalService] [io-9093-exec-10] c.a.h.Service.HospitalService            : Récupération de l'hôpital avec l'ID: 1
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0 where h1_0.id=?
+2026-01-13T07:11:35.002+01:00  INFO 6784 --- [hospitalService] [io-9093-exec-10] c.a.h.Service.HospitalService            : Hôpital récupéré avec succès - ID: 1, Nom: Hpital Ibn Rochd
+2026-01-13T07:11:35.040+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-3] c.a.h.Controller.HospitalController      : Requête GET /hospital/1 - Récupération de l'hôpital
+2026-01-13T07:11:35.040+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-3] c.a.h.Service.HospitalService            : Récupération de l'hôpital avec l'ID: 1
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0 where h1_0.id=?
+2026-01-13T07:11:35.052+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-3] c.a.h.Service.HospitalService            : Hôpital récupéré avec succès - ID: 1, Nom: Hpital Ibn Rochd
+2026-01-13T07:11:35.088+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-4] c.a.h.Controller.HospitalController      : Requête GET /hospital/1 - Récupération de l'hôpital
+2026-01-13T07:11:35.088+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-4] c.a.h.Service.HospitalService            : Récupération de l'hôpital avec l'ID: 1
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0 where h1_0.id=?
+2026-01-13T07:11:35.100+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-4] c.a.h.Service.HospitalService            : Hôpital récupéré avec succès - ID: 1, Nom: Hpital Ibn Rochd
+2026-01-13T07:11:35.123+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-7] c.a.h.Controller.HospitalController      : Requête GET /hospital/1 - Récupération de l'hôpital
+2026-01-13T07:11:35.123+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-7] c.a.h.Service.HospitalService            : Récupération de l'hôpital avec l'ID: 1
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0 where h1_0.id=?
+2026-01-13T07:11:35.137+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-7] c.a.h.Service.HospitalService            : Hôpital récupéré avec succès - ID: 1, Nom: Hpital Ibn Rochd
+2026-01-13T07:12:13.481+01:00  INFO 6784 --- [hospitalService] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-01-13T07:14:55.213+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-2] c.a.h.Controller.HospitalController      : Requête GET /hospital/2 - Récupération de l'hôpital
+2026-01-13T07:14:55.213+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-2] c.a.h.Service.HospitalService            : Récupération de l'hôpital avec l'ID: 2
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0 where h1_0.id=?
+2026-01-13T07:14:55.255+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-2] c.a.h.Service.HospitalService            : Hôpital récupéré avec succès - ID: 2, Nom: CHU Ibn Sina
+2026-01-13T07:14:55.415+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-5] c.a.h.Controller.HospitalController      : Requête GET /hospital/3 - Récupération de l'hôpital
+2026-01-13T07:14:55.415+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-5] c.a.h.Service.HospitalService            : Récupération de l'hôpital avec l'ID: 3
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0 where h1_0.id=?
+2026-01-13T07:14:55.453+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-5] c.a.h.Service.HospitalService            : Hôpital récupéré avec succès - ID: 3, Nom: Hpital Test
+2026-01-13T07:14:55.609+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-6] c.a.h.Controller.HospitalController      : Requête GET /hospital/2 - Récupération de l'hôpital
+2026-01-13T07:14:55.609+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-6] c.a.h.Service.HospitalService            : Récupération de l'hôpital avec l'ID: 2
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0 where h1_0.id=?
+2026-01-13T07:14:55.651+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-6] c.a.h.Service.HospitalService            : Hôpital récupéré avec succès - ID: 2, Nom: CHU Ibn Sina
+2026-01-13T07:14:55.803+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-9] c.a.h.Controller.HospitalController      : Requête GET /hospital/3 - Récupération de l'hôpital
+2026-01-13T07:14:55.805+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-9] c.a.h.Service.HospitalService            : Récupération de l'hôpital avec l'ID: 3
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0 where h1_0.id=?
+2026-01-13T07:14:55.846+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-9] c.a.h.Service.HospitalService            : Hôpital récupéré avec succès - ID: 3, Nom: Hpital Test
+2026-01-13T07:14:56.009+01:00  INFO 6784 --- [hospitalService] [io-9093-exec-10] c.a.h.Controller.HospitalController      : Requête GET /hospital/2 - Récupération de l'hôpital
+2026-01-13T07:14:56.010+01:00  INFO 6784 --- [hospitalService] [io-9093-exec-10] c.a.h.Service.HospitalService            : Récupération de l'hôpital avec l'ID: 2
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0 where h1_0.id=?
+2026-01-13T07:14:56.056+01:00  INFO 6784 --- [hospitalService] [io-9093-exec-10] c.a.h.Service.HospitalService            : Hôpital récupéré avec succès - ID: 2, Nom: CHU Ibn Sina
+2026-01-13T07:14:56.302+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-3] c.a.h.Controller.HospitalController      : Requête GET /hospital/1 - Récupération de l'hôpital
+2026-01-13T07:14:56.303+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-3] c.a.h.Service.HospitalService            : Récupération de l'hôpital avec l'ID: 1
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0 where h1_0.id=?
+2026-01-13T07:14:56.332+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-3] c.a.h.Service.HospitalService            : Hôpital récupéré avec succès - ID: 1, Nom: Hpital Ibn Rochd
+2026-01-13T07:14:56.414+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-4] c.a.h.Controller.HospitalController      : Requête GET /hospital/0 - Récupération de l'hôpital
+2026-01-13T07:14:56.415+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-4] c.a.h.Service.HospitalService            : Récupération de l'hôpital avec l'ID: 0
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0 where h1_0.id=?
+2026-01-13T07:14:56.431+01:00  WARN 6784 --- [hospitalService] [nio-9093-exec-4] c.a.h.Service.HospitalService            : Hôpital non trouvé avec l'ID: 0
+2026-01-13T07:14:56.434+01:00  WARN 6784 --- [hospitalService] [nio-9093-exec-4] c.a.h.Exception.GlobalExceptionHandler   : Ressource non trouvée: Hospital not found with id: 0
+2026-01-13T07:14:56.436+01:00  WARN 6784 --- [hospitalService] [nio-9093-exec-4] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [jakarta.persistence.EntityNotFoundException: Hospital not found with id: 0]
+2026-01-13T07:14:56.484+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-7] c.a.h.Controller.HospitalController      : Requête GET /hospital/1 - Récupération de l'hôpital
+2026-01-13T07:14:56.484+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-7] c.a.h.Service.HospitalService            : Récupération de l'hôpital avec l'ID: 1
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0 where h1_0.id=?
+2026-01-13T07:14:56.495+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-7] c.a.h.Service.HospitalService            : Hôpital récupéré avec succès - ID: 1, Nom: Hpital Ibn Rochd
+2026-01-13T07:14:56.515+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-8] c.a.h.Controller.HospitalController      : Requête GET /hospital/1 - Récupération de l'hôpital
+2026-01-13T07:14:56.516+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-8] c.a.h.Service.HospitalService            : Récupération de l'hôpital avec l'ID: 1
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0 where h1_0.id=?
+2026-01-13T07:14:56.526+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-8] c.a.h.Service.HospitalService            : Hôpital récupéré avec succès - ID: 1, Nom: Hpital Ibn Rochd
+2026-01-13T07:14:56.557+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-1] c.a.h.Controller.HospitalController      : Requête GET /hospital/1 - Récupération de l'hôpital
+2026-01-13T07:14:56.557+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-1] c.a.h.Service.HospitalService            : Récupération de l'hôpital avec l'ID: 1
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0 where h1_0.id=?
+2026-01-13T07:14:56.572+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-1] c.a.h.Service.HospitalService            : Hôpital récupéré avec succès - ID: 1, Nom: Hpital Ibn Rochd
+2026-01-13T07:14:56.622+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-2] c.a.h.Controller.HospitalController      : Requête GET /hospital/1 - Récupération de l'hôpital
+2026-01-13T07:14:56.622+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-2] c.a.h.Service.HospitalService            : Récupération de l'hôpital avec l'ID: 1
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0 where h1_0.id=?
+2026-01-13T07:14:56.652+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-2] c.a.h.Service.HospitalService            : Hôpital récupéré avec succès - ID: 1, Nom: Hpital Ibn Rochd
+2026-01-13T07:14:56.743+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-5] c.a.h.Controller.HospitalController      : Requête GET /hospital/1 - Récupération de l'hôpital
+2026-01-13T07:14:56.744+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-5] c.a.h.Service.HospitalService            : Récupération de l'hôpital avec l'ID: 1
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0 where h1_0.id=?
+2026-01-13T07:14:56.776+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-5] c.a.h.Service.HospitalService            : Hôpital récupéré avec succès - ID: 1, Nom: Hpital Ibn Rochd
+2026-01-13T07:14:56.831+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-6] c.a.h.Controller.HospitalController      : Requête GET /hospital/1 - Récupération de l'hôpital
+2026-01-13T07:14:56.832+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-6] c.a.h.Service.HospitalService            : Récupération de l'hôpital avec l'ID: 1
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0 where h1_0.id=?
+2026-01-13T07:14:56.866+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-6] c.a.h.Service.HospitalService            : Hôpital récupéré avec succès - ID: 1, Nom: Hpital Ibn Rochd
+2026-01-13T07:15:35.113+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-9] c.a.h.Controller.HospitalController      : Requête GET /hospital - Récupération de tous les hôpitaux
+2026-01-13T07:15:35.114+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-9] c.a.h.Service.HospitalService            : Récupération de tous les hôpitaux
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0
+2026-01-13T07:15:35.895+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-9] c.a.h.Service.HospitalService            : Récupération réussie de 3 hôpitaux
+2026-01-13T07:16:18.758+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-4] c.a.h.Controller.HospitalController      : Requête GET /hospital/2 - Récupération de l'hôpital
+2026-01-13T07:16:18.758+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-4] c.a.h.Service.HospitalService            : Récupération de l'hôpital avec l'ID: 2
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0 where h1_0.id=?
+2026-01-13T07:16:18.797+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-4] c.a.h.Service.HospitalService            : Hôpital récupéré avec succès - ID: 2, Nom: CHU Ibn Sina
+2026-01-13T07:16:18.954+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-7] c.a.h.Controller.HospitalController      : Requête GET /hospital/3 - Récupération de l'hôpital
+2026-01-13T07:16:18.954+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-7] c.a.h.Service.HospitalService            : Récupération de l'hôpital avec l'ID: 3
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0 where h1_0.id=?
+2026-01-13T07:16:18.989+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-7] c.a.h.Service.HospitalService            : Hôpital récupéré avec succès - ID: 3, Nom: Hpital Test
+2026-01-13T07:16:19.132+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-8] c.a.h.Controller.HospitalController      : Requête GET /hospital/2 - Récupération de l'hôpital
+2026-01-13T07:16:19.132+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-8] c.a.h.Service.HospitalService            : Récupération de l'hôpital avec l'ID: 2
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0 where h1_0.id=?
+2026-01-13T07:16:19.166+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-8] c.a.h.Service.HospitalService            : Hôpital récupéré avec succès - ID: 2, Nom: CHU Ibn Sina
+2026-01-13T07:16:19.337+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-1] c.a.h.Controller.HospitalController      : Requête GET /hospital/3 - Récupération de l'hôpital
+2026-01-13T07:16:19.337+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-1] c.a.h.Service.HospitalService            : Récupération de l'hôpital avec l'ID: 3
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0 where h1_0.id=?
+2026-01-13T07:16:19.353+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-1] c.a.h.Service.HospitalService            : Hôpital récupéré avec succès - ID: 3, Nom: Hpital Test
+2026-01-13T07:16:19.412+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-2] c.a.h.Controller.HospitalController      : Requête GET /hospital/2 - Récupération de l'hôpital
+2026-01-13T07:16:19.412+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-2] c.a.h.Service.HospitalService            : Récupération de l'hôpital avec l'ID: 2
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0 where h1_0.id=?
+2026-01-13T07:16:19.426+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-2] c.a.h.Service.HospitalService            : Hôpital récupéré avec succès - ID: 2, Nom: CHU Ibn Sina
+2026-01-13T07:16:19.493+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-5] c.a.h.Controller.HospitalController      : Requête GET /hospital/1 - Récupération de l'hôpital
+2026-01-13T07:16:19.493+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-5] c.a.h.Service.HospitalService            : Récupération de l'hôpital avec l'ID: 1
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0 where h1_0.id=?
+2026-01-13T07:16:19.509+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-5] c.a.h.Service.HospitalService            : Hôpital récupéré avec succès - ID: 1, Nom: Hpital Ibn Rochd
+2026-01-13T07:16:19.582+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-6] c.a.h.Controller.HospitalController      : Requête GET /hospital/0 - Récupération de l'hôpital
+2026-01-13T07:16:19.583+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-6] c.a.h.Service.HospitalService            : Récupération de l'hôpital avec l'ID: 0
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0 where h1_0.id=?
+2026-01-13T07:16:19.597+01:00  WARN 6784 --- [hospitalService] [nio-9093-exec-6] c.a.h.Service.HospitalService            : Hôpital non trouvé avec l'ID: 0
+2026-01-13T07:16:19.598+01:00  WARN 6784 --- [hospitalService] [nio-9093-exec-6] c.a.h.Exception.GlobalExceptionHandler   : Ressource non trouvée: Hospital not found with id: 0
+2026-01-13T07:16:19.600+01:00  WARN 6784 --- [hospitalService] [nio-9093-exec-6] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [jakarta.persistence.EntityNotFoundException: Hospital not found with id: 0]
+2026-01-13T07:16:19.648+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-9] c.a.h.Controller.HospitalController      : Requête GET /hospital/1 - Récupération de l'hôpital
+2026-01-13T07:16:19.648+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-9] c.a.h.Service.HospitalService            : Récupération de l'hôpital avec l'ID: 1
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0 where h1_0.id=?
+2026-01-13T07:16:19.666+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-9] c.a.h.Service.HospitalService            : Hôpital récupéré avec succès - ID: 1, Nom: Hpital Ibn Rochd
+2026-01-13T07:16:19.695+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-3] c.a.h.Controller.HospitalController      : Requête GET /hospital/1 - Récupération de l'hôpital
+2026-01-13T07:16:19.696+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-3] c.a.h.Service.HospitalService            : Récupération de l'hôpital avec l'ID: 1
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0 where h1_0.id=?
+2026-01-13T07:16:19.711+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-3] c.a.h.Service.HospitalService            : Hôpital récupéré avec succès - ID: 1, Nom: Hpital Ibn Rochd
+2026-01-13T07:16:19.757+01:00  INFO 6784 --- [hospitalService] [io-9093-exec-10] c.a.h.Controller.HospitalController      : Requête GET /hospital/1 - Récupération de l'hôpital
+2026-01-13T07:16:19.758+01:00  INFO 6784 --- [hospitalService] [io-9093-exec-10] c.a.h.Service.HospitalService            : Récupération de l'hôpital avec l'ID: 1
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0 where h1_0.id=?
+2026-01-13T07:16:19.779+01:00  INFO 6784 --- [hospitalService] [io-9093-exec-10] c.a.h.Service.HospitalService            : Hôpital récupéré avec succès - ID: 1, Nom: Hpital Ibn Rochd
+2026-01-13T07:16:19.811+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-4] c.a.h.Controller.HospitalController      : Requête GET /hospital/1 - Récupération de l'hôpital
+2026-01-13T07:16:19.811+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-4] c.a.h.Service.HospitalService            : Récupération de l'hôpital avec l'ID: 1
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0 where h1_0.id=?
+2026-01-13T07:16:19.826+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-4] c.a.h.Service.HospitalService            : Hôpital récupéré avec succès - ID: 1, Nom: Hpital Ibn Rochd
+2026-01-13T07:16:19.889+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-7] c.a.h.Controller.HospitalController      : Requête GET /hospital/1 - Récupération de l'hôpital
+2026-01-13T07:16:19.890+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-7] c.a.h.Service.HospitalService            : Récupération de l'hôpital avec l'ID: 1
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0 where h1_0.id=?
+2026-01-13T07:16:19.925+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-7] c.a.h.Service.HospitalService            : Hôpital récupéré avec succès - ID: 1, Nom: Hpital Ibn Rochd
+2026-01-13T07:16:19.981+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-8] c.a.h.Controller.HospitalController      : Requête GET /hospital/1 - Récupération de l'hôpital
+2026-01-13T07:16:19.982+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-8] c.a.h.Service.HospitalService            : Récupération de l'hôpital avec l'ID: 1
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0 where h1_0.id=?
+2026-01-13T07:16:20.018+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-8] c.a.h.Service.HospitalService            : Hôpital récupéré avec succès - ID: 1, Nom: Hpital Ibn Rochd
+2026-01-13T07:16:24.923+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-1] c.a.h.Controller.HospitalController      : Requête GET /hospital - Récupération de tous les hôpitaux
+2026-01-13T07:16:24.923+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-1] c.a.h.Service.HospitalService            : Récupération de tous les hôpitaux
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0
+2026-01-13T07:16:24.968+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-1] c.a.h.Service.HospitalService            : Récupération réussie de 3 hôpitaux
+2026-01-13T07:17:13.494+01:00  INFO 6784 --- [hospitalService] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-01-13T07:18:49.643+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-9] c.a.h.Controller.HospitalController      : Requête GET /hospital/2 - Récupération de l'hôpital
+2026-01-13T07:18:49.643+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-9] c.a.h.Service.HospitalService            : Récupération de l'hôpital avec l'ID: 2
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0 where h1_0.id=?
+2026-01-13T07:18:49.697+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-9] c.a.h.Service.HospitalService            : Hôpital récupéré avec succès - ID: 2, Nom: CHU Ibn Sina
+2026-01-13T07:18:49.849+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-3] c.a.h.Controller.HospitalController      : Requête GET /hospital/3 - Récupération de l'hôpital
+2026-01-13T07:18:49.849+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-3] c.a.h.Service.HospitalService            : Récupération de l'hôpital avec l'ID: 3
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0 where h1_0.id=?
+2026-01-13T07:18:49.886+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-3] c.a.h.Service.HospitalService            : Hôpital récupéré avec succès - ID: 3, Nom: Hpital Test
+2026-01-13T07:18:50.058+01:00  INFO 6784 --- [hospitalService] [io-9093-exec-10] c.a.h.Controller.HospitalController      : Requête GET /hospital/2 - Récupération de l'hôpital
+2026-01-13T07:18:50.058+01:00  INFO 6784 --- [hospitalService] [io-9093-exec-10] c.a.h.Service.HospitalService            : Récupération de l'hôpital avec l'ID: 2
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0 where h1_0.id=?
+2026-01-13T07:18:50.092+01:00  INFO 6784 --- [hospitalService] [io-9093-exec-10] c.a.h.Service.HospitalService            : Hôpital récupéré avec succès - ID: 2, Nom: CHU Ibn Sina
+2026-01-13T07:18:50.248+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-4] c.a.h.Controller.HospitalController      : Requête GET /hospital/3 - Récupération de l'hôpital
+2026-01-13T07:18:50.249+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-4] c.a.h.Service.HospitalService            : Récupération de l'hôpital avec l'ID: 3
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0 where h1_0.id=?
+2026-01-13T07:18:50.290+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-4] c.a.h.Service.HospitalService            : Hôpital récupéré avec succès - ID: 3, Nom: Hpital Test
+2026-01-13T07:18:50.455+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-7] c.a.h.Controller.HospitalController      : Requête GET /hospital/2 - Récupération de l'hôpital
+2026-01-13T07:18:50.455+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-7] c.a.h.Service.HospitalService            : Récupération de l'hôpital avec l'ID: 2
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0 where h1_0.id=?
+2026-01-13T07:18:50.491+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-7] c.a.h.Service.HospitalService            : Hôpital récupéré avec succès - ID: 2, Nom: CHU Ibn Sina
+2026-01-13T07:18:50.629+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-8] c.a.h.Controller.HospitalController      : Requête GET /hospital/1 - Récupération de l'hôpital
+2026-01-13T07:18:50.629+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-8] c.a.h.Service.HospitalService            : Récupération de l'hôpital avec l'ID: 1
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0 where h1_0.id=?
+2026-01-13T07:18:50.664+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-8] c.a.h.Service.HospitalService            : Hôpital récupéré avec succès - ID: 1, Nom: Hpital Ibn Rochd
+2026-01-13T07:18:50.817+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-1] c.a.h.Controller.HospitalController      : Requête GET /hospital/0 - Récupération de l'hôpital
+2026-01-13T07:18:50.818+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-1] c.a.h.Service.HospitalService            : Récupération de l'hôpital avec l'ID: 0
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0 where h1_0.id=?
+2026-01-13T07:18:50.851+01:00  WARN 6784 --- [hospitalService] [nio-9093-exec-1] c.a.h.Service.HospitalService            : Hôpital non trouvé avec l'ID: 0
+2026-01-13T07:18:50.853+01:00  WARN 6784 --- [hospitalService] [nio-9093-exec-1] c.a.h.Exception.GlobalExceptionHandler   : Ressource non trouvée: Hospital not found with id: 0
+2026-01-13T07:18:50.855+01:00  WARN 6784 --- [hospitalService] [nio-9093-exec-1] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [jakarta.persistence.EntityNotFoundException: Hospital not found with id: 0]
+2026-01-13T07:18:50.936+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-2] c.a.h.Controller.HospitalController      : Requête GET /hospital/1 - Récupération de l'hôpital
+2026-01-13T07:18:50.937+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-2] c.a.h.Service.HospitalService            : Récupération de l'hôpital avec l'ID: 1
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0 where h1_0.id=?
+2026-01-13T07:18:50.976+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-2] c.a.h.Service.HospitalService            : Hôpital récupéré avec succès - ID: 1, Nom: Hpital Ibn Rochd
+2026-01-13T07:18:51.034+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-5] c.a.h.Controller.HospitalController      : Requête GET /hospital/1 - Récupération de l'hôpital
+2026-01-13T07:18:51.034+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-5] c.a.h.Service.HospitalService            : Récupération de l'hôpital avec l'ID: 1
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0 where h1_0.id=?
+2026-01-13T07:18:51.060+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-5] c.a.h.Service.HospitalService            : Hôpital récupéré avec succès - ID: 1, Nom: Hpital Ibn Rochd
+2026-01-13T07:18:51.162+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-6] c.a.h.Controller.HospitalController      : Requête GET /hospital/1 - Récupération de l'hôpital
+2026-01-13T07:18:51.163+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-6] c.a.h.Service.HospitalService            : Récupération de l'hôpital avec l'ID: 1
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0 where h1_0.id=?
+2026-01-13T07:18:51.193+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-6] c.a.h.Service.HospitalService            : Hôpital récupéré avec succès - ID: 1, Nom: Hpital Ibn Rochd
+2026-01-13T07:18:51.242+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-9] c.a.h.Controller.HospitalController      : Requête GET /hospital/1 - Récupération de l'hôpital
+2026-01-13T07:18:51.242+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-9] c.a.h.Service.HospitalService            : Récupération de l'hôpital avec l'ID: 1
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0 where h1_0.id=?
+2026-01-13T07:18:51.271+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-9] c.a.h.Service.HospitalService            : Hôpital récupéré avec succès - ID: 1, Nom: Hpital Ibn Rochd
+2026-01-13T07:18:51.348+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-3] c.a.h.Controller.HospitalController      : Requête GET /hospital/1 - Récupération de l'hôpital
+2026-01-13T07:18:51.349+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-3] c.a.h.Service.HospitalService            : Récupération de l'hôpital avec l'ID: 1
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0 where h1_0.id=?
+2026-01-13T07:18:51.376+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-3] c.a.h.Service.HospitalService            : Hôpital récupéré avec succès - ID: 1, Nom: Hpital Ibn Rochd
+2026-01-13T07:18:51.434+01:00  INFO 6784 --- [hospitalService] [io-9093-exec-10] c.a.h.Controller.HospitalController      : Requête GET /hospital/1 - Récupération de l'hôpital
+2026-01-13T07:18:51.434+01:00  INFO 6784 --- [hospitalService] [io-9093-exec-10] c.a.h.Service.HospitalService            : Récupération de l'hôpital avec l'ID: 1
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0 where h1_0.id=?
+2026-01-13T07:18:51.465+01:00  INFO 6784 --- [hospitalService] [io-9093-exec-10] c.a.h.Service.HospitalService            : Hôpital récupéré avec succès - ID: 1, Nom: Hpital Ibn Rochd
+2026-01-13T07:19:36.734+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-4] c.a.h.Controller.HospitalController      : Requête GET /hospital/1 - Récupération de l'hôpital
+2026-01-13T07:19:36.734+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-4] c.a.h.Service.HospitalService            : Récupération de l'hôpital avec l'ID: 1
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0 where h1_0.id=?
+2026-01-13T07:19:36.754+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-4] c.a.h.Service.HospitalService            : Hôpital récupéré avec succès - ID: 1, Nom: Hpital Ibn Rochd
+2026-01-13T07:19:44.808+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-7] c.a.h.Controller.HospitalController      : Requête GET /hospital/1 - Récupération de l'hôpital
+2026-01-13T07:19:44.808+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-7] c.a.h.Service.HospitalService            : Récupération de l'hôpital avec l'ID: 1
+2026-01-13T07:19:44.822+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-8] c.a.h.Controller.HospitalController      : Requête GET /hospital/1 - Récupération de l'hôpital
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0 where h1_0.id=?
+2026-01-13T07:19:44.822+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-8] c.a.h.Service.HospitalService            : Récupération de l'hôpital avec l'ID: 1
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0 where h1_0.id=?
+2026-01-13T07:19:44.840+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-7] c.a.h.Service.HospitalService            : Hôpital récupéré avec succès - ID: 1, Nom: Hpital Ibn Rochd
+2026-01-13T07:19:44.863+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-8] c.a.h.Service.HospitalService            : Hôpital récupéré avec succès - ID: 1, Nom: Hpital Ibn Rochd
+2026-01-13T07:19:44.953+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-1] c.a.h.Controller.HospitalController      : Requête GET /hospital/1 - Récupération de l'hôpital
+2026-01-13T07:19:44.954+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-1] c.a.h.Service.HospitalService            : Récupération de l'hôpital avec l'ID: 1
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0 where h1_0.id=?
+2026-01-13T07:19:44.969+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-2] c.a.h.Controller.HospitalController      : Requête GET /hospital/1 - Récupération de l'hôpital
+2026-01-13T07:19:44.969+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-2] c.a.h.Service.HospitalService            : Récupération de l'hôpital avec l'ID: 1
+2026-01-13T07:19:44.973+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-1] c.a.h.Service.HospitalService            : Hôpital récupéré avec succès - ID: 1, Nom: Hpital Ibn Rochd
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0 where h1_0.id=?
+2026-01-13T07:19:44.983+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-2] c.a.h.Service.HospitalService            : Hôpital récupéré avec succès - ID: 1, Nom: Hpital Ibn Rochd
+2026-01-13T07:19:44.998+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-5] c.a.h.Controller.HospitalController      : Requête GET /hospital/1 - Récupération de l'hôpital
+2026-01-13T07:19:44.999+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-5] c.a.h.Service.HospitalService            : Récupération de l'hôpital avec l'ID: 1
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0 where h1_0.id=?
+2026-01-13T07:19:45.009+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-6] c.a.h.Controller.HospitalController      : Requête GET /hospital/1 - Récupération de l'hôpital
+2026-01-13T07:19:45.009+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-6] c.a.h.Service.HospitalService            : Récupération de l'hôpital avec l'ID: 1
+2026-01-13T07:19:45.013+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-5] c.a.h.Service.HospitalService            : Hôpital récupéré avec succès - ID: 1, Nom: Hpital Ibn Rochd
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0 where h1_0.id=?
+2026-01-13T07:19:45.022+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-6] c.a.h.Service.HospitalService            : Hôpital récupéré avec succès - ID: 1, Nom: Hpital Ibn Rochd
+2026-01-13T07:19:45.049+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-9] c.a.h.Controller.HospitalController      : Requête GET /hospital/1 - Récupération de l'hôpital
+2026-01-13T07:19:45.049+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-9] c.a.h.Service.HospitalService            : Récupération de l'hôpital avec l'ID: 1
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0 where h1_0.id=?
+2026-01-13T07:19:45.060+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-9] c.a.h.Service.HospitalService            : Hôpital récupéré avec succès - ID: 1, Nom: Hpital Ibn Rochd
+2026-01-13T07:19:45.081+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-3] c.a.h.Controller.HospitalController      : Requête GET /hospital/1 - Récupération de l'hôpital
+2026-01-13T07:19:45.081+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-3] c.a.h.Service.HospitalService            : Récupération de l'hôpital avec l'ID: 1
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0 where h1_0.id=?
+2026-01-13T07:19:45.093+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-3] c.a.h.Service.HospitalService            : Hôpital récupéré avec succès - ID: 1, Nom: Hpital Ibn Rochd
+2026-01-13T07:19:45.104+01:00  INFO 6784 --- [hospitalService] [io-9093-exec-10] c.a.h.Controller.HospitalController      : Requête GET /hospital/1 - Récupération de l'hôpital
+2026-01-13T07:19:45.104+01:00  INFO 6784 --- [hospitalService] [io-9093-exec-10] c.a.h.Service.HospitalService            : Récupération de l'hôpital avec l'ID: 1
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0 where h1_0.id=?
+2026-01-13T07:19:45.117+01:00  INFO 6784 --- [hospitalService] [io-9093-exec-10] c.a.h.Service.HospitalService            : Hôpital récupéré avec succès - ID: 1, Nom: Hpital Ibn Rochd
+2026-01-13T07:19:45.130+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-4] c.a.h.Controller.HospitalController      : Requête GET /hospital/1 - Récupération de l'hôpital
+2026-01-13T07:19:45.130+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-4] c.a.h.Service.HospitalService            : Récupération de l'hôpital avec l'ID: 1
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0 where h1_0.id=?
+2026-01-13T07:19:45.140+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-7] c.a.h.Controller.HospitalController      : Requête GET /hospital/1 - Récupération de l'hôpital
+2026-01-13T07:19:45.140+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-7] c.a.h.Service.HospitalService            : Récupération de l'hôpital avec l'ID: 1
+2026-01-13T07:19:45.142+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-4] c.a.h.Service.HospitalService            : Hôpital récupéré avec succès - ID: 1, Nom: Hpital Ibn Rochd
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0 where h1_0.id=?
+2026-01-13T07:19:45.152+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-7] c.a.h.Service.HospitalService            : Hôpital récupéré avec succès - ID: 1, Nom: Hpital Ibn Rochd
+2026-01-13T07:19:45.166+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-8] c.a.h.Controller.HospitalController      : Requête GET /hospital/1 - Récupération de l'hôpital
+2026-01-13T07:19:45.166+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-8] c.a.h.Service.HospitalService            : Récupération de l'hôpital avec l'ID: 1
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0 where h1_0.id=?
+2026-01-13T07:19:45.178+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-8] c.a.h.Service.HospitalService            : Hôpital récupéré avec succès - ID: 1, Nom: Hpital Ibn Rochd
+2026-01-13T07:19:45.189+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-1] c.a.h.Controller.HospitalController      : Requête GET /hospital/1 - Récupération de l'hôpital
+2026-01-13T07:19:45.189+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-1] c.a.h.Service.HospitalService            : Récupération de l'hôpital avec l'ID: 1
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0 where h1_0.id=?
+2026-01-13T07:19:45.201+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-1] c.a.h.Service.HospitalService            : Hôpital récupéré avec succès - ID: 1, Nom: Hpital Ibn Rochd
+2026-01-13T07:19:45.227+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-2] c.a.h.Controller.HospitalController      : Requête GET /hospital/1 - Récupération de l'hôpital
+2026-01-13T07:19:45.227+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-2] c.a.h.Service.HospitalService            : Récupération de l'hôpital avec l'ID: 1
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0 where h1_0.id=?
+2026-01-13T07:19:45.242+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-2] c.a.h.Service.HospitalService            : Hôpital récupéré avec succès - ID: 1, Nom: Hpital Ibn Rochd
+2026-01-13T07:19:47.804+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-5] c.a.h.Controller.HospitalController      : Requête GET /hospital/2 - Récupération de l'hôpital
+2026-01-13T07:19:47.804+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-5] c.a.h.Service.HospitalService            : Récupération de l'hôpital avec l'ID: 2
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0 where h1_0.id=?
+2026-01-13T07:19:47.823+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-5] c.a.h.Service.HospitalService            : Hôpital récupéré avec succès - ID: 2, Nom: CHU Ibn Sina
+2026-01-13T07:19:48.125+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-6] c.a.h.Controller.HospitalController      : Requête GET /hospital/1 - Récupération de l'hôpital
+2026-01-13T07:19:48.126+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-6] c.a.h.Service.HospitalService            : Récupération de l'hôpital avec l'ID: 1
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0 where h1_0.id=?
+2026-01-13T07:19:48.143+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-6] c.a.h.Service.HospitalService            : Hôpital récupéré avec succès - ID: 1, Nom: Hpital Ibn Rochd
+2026-01-13T07:19:52.351+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-9] c.a.h.Controller.HospitalController      : Requête GET /hospital/2 - Récupération de l'hôpital
+2026-01-13T07:19:52.352+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-9] c.a.h.Service.HospitalService            : Récupération de l'hôpital avec l'ID: 2
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0 where h1_0.id=?
+2026-01-13T07:19:52.392+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-9] c.a.h.Service.HospitalService            : Hôpital récupéré avec succès - ID: 2, Nom: CHU Ibn Sina
+2026-01-13T07:19:52.863+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-3] c.a.h.Controller.HospitalController      : Requête GET /hospital/1 - Récupération de l'hôpital
+2026-01-13T07:19:52.863+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-3] c.a.h.Service.HospitalService            : Récupération de l'hôpital avec l'ID: 1
+Hibernate: select h1_0.id,h1_0.hospital_nom,h1_0.hospital_num,h1_0.latitude,h1_0.longitude from hospital h1_0 where h1_0.id=?
+2026-01-13T07:19:52.893+01:00  INFO 6784 --- [hospitalService] [nio-9093-exec-3] c.a.h.Service.HospitalService            : Hôpital récupéré avec succès - ID: 1, Nom: Hpital Ibn Rochd

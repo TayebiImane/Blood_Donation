@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Base application theme. -->
+    <style name="Theme.LifeLink" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorSecondaryVariant">@color/secondary_dark</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor" tools:targetApi="l">?attr/colorPrimaryVariant</item>
+
+        <!-- Customize your theme here. -->
+        <item name="android:colorBackground">@color/background</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+
+        <!-- Text Styles -->
+        <item name="android:textViewStyle">@style/Widget.LifeLink.TextView</item>
+        <item name="textAppearanceHeadline1">@style/Widget.LifeLink.TextView.Headline1</item>
+        <item name="textAppearanceHeadline2">@style/Widget.LifeLink.TextView.Headline2</item>
+        <item name="textAppearanceHeadline3">@style/Widget.LifeLink.TextView.Headline3</item>
+        <item name="textAppearanceHeadline4">@style/Widget.LifeLink.TextView.Headline4</item>
+        <item name="textAppearanceHeadline5">@style/Widget.LifeLink.TextView.Headline5</item>
+        <item name="textAppearanceHeadline6">@style/Widget.LifeLink.TextView.Headline6</item>
+        <item name="textAppearanceSubtitle1">@style/Widget.LifeLink.TextView.Subtitle1</item>
+        <item name="textAppearanceSubtitle2">@style/Widget.LifeLink.TextView.Subtitle2</item>
+        <item name="textAppearanceBody1">@style/Widget.LifeLink.TextView.Body1</item>
+        <item name="textAppearanceBody2">@style/Widget.LifeLink.TextView.Body2</item>
+        <item name="textAppearanceButton">@style/Widget.LifeLink.TextView.Button</item>
+        <item name="textAppearanceCaption">@style/Widget.LifeLink.TextView.Caption</item>
+        <item name="textAppearanceOverline">@style/Widget.LifeLink.TextView.Overline</item>
+
+        <!-- Button Style -->
+        <item name="materialButtonStyle">@style/Widget.LifeLink.Button</item>
+
+        <!-- TextInput Style -->
+        <item name="textInputStyle">@style/Widget.LifeLink.TextInputLayout</item>
+
+        <!-- Card Style -->
+        <item name="materialCardViewStyle">@style/Widget.LifeLink.Card</item>
+
+    </style>
+
+    <style name="Theme.LifeLink.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+    <!-- Text Styles -->
+    <style name="Widget.LifeLink.TextView" parent="Widget.MaterialComponents.TextView">
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <style name="Widget.LifeLink.TextView.Headline1" parent="TextAppearance.MaterialComponents.Headline1" />
+    <style name="Widget.LifeLink.TextView.Headline2" parent="TextAppearance.MaterialComponents.Headline2" />
+    <style name="Widget.LifeLink.TextView.Headline3" parent="TextAppearance.MaterialComponents.Headline3" />
+    <style name="Widget.LifeLink.TextView.Headline4" parent="TextAppearance.MaterialComponents.Headline4" />
+    <style name="Widget.LifeLink.TextView.Headline5" parent="TextAppearance.MaterialComponents.Headline5" />
+    <style name="Widget.LifeLink.TextView.Headline6" parent="TextAppearance.MaterialComponents.Headline6" />
+    <style name="Widget.LifeLink.TextView.Subtitle1" parent="TextAppearance.MaterialComponents.Subtitle1" />
+    <style name="Widget.LifeLink.TextView.Subtitle2" parent="TextAppearance.MaterialComponents.Subtitle2" />
+    <style name="Widget.LifeLink.TextView.Body1" parent="TextAppearance.MaterialComponents.Body1" />
+    <style name="Widget.LifeLink.TextView.Body2" parent="TextAppearance.MaterialComponents.Body2" />
+    <style name="Widget.LifeLink.TextView.Button" parent="TextAppearance.MaterialComponents.Button" />
+    <style name="Widget.LifeLink.TextView.Caption" parent="TextAppearance.MaterialComponents.Caption" />
+    <style name="Widget.LifeLink.TextView.Overline" parent="TextAppearance.MaterialComponents.Overline" />
+
+
+    <!-- Button Style -->
+    <style name="Widget.LifeLink.Button" parent="Widget.MaterialComponents.Button">
+        <item name="android:textColor">@color/white</item>
+        <item name="backgroundTint">@color/primary</item>
+        <item name="cornerRadius">8dp</item>
+        <item name="android:paddingTop">16dp</item>
+        <item name="android:paddingBottom">16dp</item>
+        <item name="android:layout_height">@dimen/button_height</item>
+    </style>
+
+    <!-- TextInput Style -->
+    <style name="Widget.LifeLink.TextInputLayout" parent="Widget.MaterialComponents.TextInputLayout.FilledBox">
+        <item name="boxBackgroundColor">#F0F0F0</item>
+        <item name="hintTextColor">@color/text_secondary</item>
+        <item name="boxCornerRadiusTopStart">8dp</item>
+        <item name="boxCornerRadiusTopEnd">8dp</item>
+        <item name="boxCornerRadiusBottomStart">8dp</item>
+        <item name="boxCornerRadiusBottomEnd">8dp</item>
+    </style>
+
+    <!-- Card Style -->
+    <style name="Widget.LifeLink.Card" parent="Widget.MaterialComponents.CardView">
+        <item name="cardElevation">4dp</item>
+        <item name="cardCornerRadius">12dp</item>
+        <item name="android:layout_margin">8dp</item>
+        <item name="strokeWidth">0dp</item>
+    </style>
+
+    <!-- TabLayout Style -->
+    <style name="Widget.LifeLink.TabLayout" parent="Widget.MaterialComponents.TabLayout">
+        <item name="tabIndicatorColor">@color/primary</item>
+        <item name="tabTextColor">@color/text_secondary</item>
+        <item name="tabSelectedTextColor">@color/primary</item>
+        <item name="tabRippleColor">@null</item>
+        <item name="tabTextAppearance">@style/Widget.LifeLink.TextView.Button</item>
+    </style>
+
+    <style name="Theme.App.Starting" parent="Theme.LifeLink.NoActionBar">
+        <item name="android:windowBackground">@drawable/splash_background</item>
+    </style>
+
+</resources>

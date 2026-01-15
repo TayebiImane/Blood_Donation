@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/donor_nav_graph"
+    app:startDestination="@id/navigation_home">
+
+    <fragment
+        android:id="@id/navigation_home"
+        android:name="com.lifelink.app.features.main.HomeFragment"
+        android:label="fragment_home"
+        tools:layout="@layout/fragment_home" >
+        <action
+            android:id="@+id/action_homeFragment_to_requestDetailFragment"
+            app:destination="@id/requestDetailFragment" />
+    </fragment>
+    <fragment
+        android:id="@id/navigation_dashboard"
+        android:name="com.lifelink.app.features.donor.DonorDashboardFragment"
+        android:label="fragment_donor_dashboard"
+        tools:layout="@layout/fragment_donor_dashboard" >
+        <action
+            android:id="@+id/action_donorDashboardFragment_to_requestDetailFragment"
+            app:destination="@id/requestDetailFragment" />
+    </fragment>
+    <fragment
+        android:id="@id/navigation_search"
+        android:name="com.lifelink.app.features.main.RequestFeedFragment"
+        android:label="fragment_request_feed"
+        tools:layout="@layout/fragment_request_feed" >
+        <action
+            android:id="@+id/action_requestFeedFragment_to_requestDetailFragment"
+            app:destination="@id/requestDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@id/requestDetailFragment"
+        android:name="com.lifelink.app.features.main.RequestDetailFragment"
+        android:label="fragment_request_detail"
+        tools:layout="@layout/fragment_request_detail" >
+        <argument
+            android:name="request"
+            app:argType="com.lifelink.app.models.BloodRequest" />
+    </fragment>
+
+    <fragment
+        android:id="@id/navigation_profile"
+        android:name="com.lifelink.app.features.donor.DonorProfileFragment"
+        android:label="fragment_donor_profile"
+        tools:layout="@layout/fragment_donor_profile" >
+        <action
+            android:id="@+id/action_donorProfileFragment_to_editProfileFragment"
+            app:destination="@id/editProfileFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/editProfileFragment"
+        android:name="com.lifelink.app.features.EditProfileFragment"
+        android:label="fragment_edit_profile"
+        tools:layout="@layout/fragment_edit_profile" />
+    <fragment
+        android:id="@+id/hospitalMapFragment"
+        android:name="com.lifelink.app.features.maps.HospitalMapFragment"
+        android:label="fragment_hospital_map"
+        tools:layout="@layout/fragment_hospital_map" />
+    <fragment
+        android:id="@id/navigation_chat"
+        android:name="com.lifelink.app.features.chat.ConversationListFragment"
+        android:label="fragment_conversation_list"
+        tools:layout="@layout/fragment_conversation_list">
+        <action
+            android:id="@+id/action_conversationListFragment_to_chatFragment"
+            app:destination="@id/chatFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/chatFragment"
+        android:name="com.lifelink.app.features.chat.ChatFragment"
+        android:label="fragment_chat"
+        tools:layout="@layout/fragment_chat" />
+</navigation>

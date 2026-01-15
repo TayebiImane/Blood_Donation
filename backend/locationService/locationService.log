@@ -1,0 +1,522 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ----------------------< com.app:locationService >-----------------------
+[INFO] Building locationService 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:4.0.0:run (default-cli) > test-compile @ locationService >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ locationService ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ locationService ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ locationService ---
+[INFO] skip non existing resourceDirectory D:\Lifelink\blood-donaiton\backend\locationService\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ locationService ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] <<< spring-boot:4.0.0:run (default-cli) < test-compile @ locationService <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:4.0.0:run (default-cli) @ locationService ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.0.0)
+
+2026-01-13T06:56:59.457+01:00  INFO 14092 --- [locationService] [  restartedMain] c.a.l.LocationServiceApplication         : Starting LocationServiceApplication using Java 17.0.12 with PID 14092 (D:\Lifelink\blood-donaiton\backend\locationService\target\classes started by HP in D:\Lifelink\blood-donaiton\backend\locationService)
+2026-01-13T06:56:59.467+01:00  INFO 14092 --- [locationService] [  restartedMain] c.a.l.LocationServiceApplication         : No active profile set, falling back to 1 default profile: "default"
+2026-01-13T06:56:59.641+01:00  INFO 14092 --- [locationService] [  restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-01-13T06:56:59.641+01:00  INFO 14092 --- [locationService] [  restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-01-13T06:57:03.187+01:00  INFO 14092 --- [locationService] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-01-13T06:57:03.835+01:00  INFO 14092 --- [locationService] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 621 ms. Found 1 JPA repository interface.
+2026-01-13T06:57:04.968+01:00  INFO 14092 --- [locationService] [  restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=dd504d08-3ad0-35d2-bba6-70088743ad4b
+2026-01-13T06:57:07.197+01:00  INFO 14092 --- [locationService] [  restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 9092 (http)
+2026-01-13T06:57:07.261+01:00  INFO 14092 --- [locationService] [  restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-01-13T06:57:07.262+01:00  INFO 14092 --- [locationService] [  restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.14]
+2026-01-13T06:57:07.433+01:00  INFO 14092 --- [locationService] [  restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 7780 ms
+2026-01-13T06:57:08.135+01:00  INFO 14092 --- [locationService] [  restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-01-13T06:57:08.364+01:00  INFO 14092 --- [locationService] [  restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 7.1.8.Final
+2026-01-13T06:57:10.556+01:00  INFO 14092 --- [locationService] [  restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-01-13T06:57:10.756+01:00  INFO 14092 --- [locationService] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-01-13T06:57:11.964+01:00  INFO 14092 --- [locationService] [  restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@51c8e2e7
+2026-01-13T06:57:11.971+01:00  INFO 14092 --- [locationService] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-01-13T06:57:12.163+01:00  WARN 14092 --- [locationService] [  restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-01-13T06:57:12.212+01:00  INFO 14092 --- [locationService] [  restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/location_db?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.44
+	Default catalog/schema: location_db/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DatasourceConnectionProviderImpl
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-01-13T06:57:15.794+01:00  INFO 14092 --- [locationService] [  restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-01-13T06:57:16.043+01:00  INFO 14092 --- [locationService] [  restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-01-13T06:57:16.349+01:00  INFO 14092 --- [locationService] [  restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-01-13T06:57:16.684+01:00  WARN 14092 --- [locationService] [  restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-01-13T06:57:18.891+01:00  INFO 14092 --- [locationService] [  restartedMain] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestClient.
+2026-01-13T06:57:19.272+01:00  WARN 14092 --- [locationService] [  restartedMain] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-01-13T06:57:19.392+01:00  INFO 14092 --- [locationService] [  restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 9092 (http) with context path '/'
+2026-01-13T06:57:19.786+01:00  INFO 14092 --- [locationService] [  restartedMain] c.a.l.LocationServiceApplication         : Started LocationServiceApplication in 24.035 seconds (process running for 28.949)
+2026-01-13T07:11:30.882+01:00  INFO 14092 --- [locationService] [nio-9092-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-01-13T07:11:30.887+01:00  INFO 14092 --- [locationService] [nio-9092-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-01-13T07:11:30.896+01:00  INFO 14092 --- [locationService] [nio-9092-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 5 ms
+2026-01-13T07:11:31.321+01:00  INFO 14092 --- [locationService] [nio-9092-exec-1] c.a.l.Controller.LocationController      : Requête GET /location/2 - Récupération de la location
+2026-01-13T07:11:31.322+01:00  INFO 14092 --- [locationService] [nio-9092-exec-1] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 2
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:11:31.606+01:00  INFO 14092 --- [locationService] [nio-9092-exec-1] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 2, Ville: Rabat
+2026-01-13T07:11:33.402+01:00  INFO 14092 --- [locationService] [nio-9092-exec-2] c.a.l.Controller.LocationController      : Requête GET /location/1 - Récupération de la location
+2026-01-13T07:11:33.403+01:00  INFO 14092 --- [locationService] [nio-9092-exec-2] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 1
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:11:33.445+01:00  INFO 14092 --- [locationService] [nio-9092-exec-2] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 1, Ville: Casablanca
+2026-01-13T07:11:33.705+01:00  INFO 14092 --- [locationService] [nio-9092-exec-3] c.a.l.Controller.LocationController      : Requête GET /location/1 - Récupération de la location
+2026-01-13T07:11:33.705+01:00  INFO 14092 --- [locationService] [nio-9092-exec-3] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 1
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:11:33.738+01:00  INFO 14092 --- [locationService] [nio-9092-exec-3] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 1, Ville: Casablanca
+2026-01-13T07:11:33.837+01:00  INFO 14092 --- [locationService] [nio-9092-exec-4] c.a.l.Controller.LocationController      : Requête GET /location/1 - Récupération de la location
+2026-01-13T07:11:33.837+01:00  INFO 14092 --- [locationService] [nio-9092-exec-4] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 1
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:11:33.871+01:00  INFO 14092 --- [locationService] [nio-9092-exec-4] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 1, Ville: Casablanca
+2026-01-13T07:11:33.893+01:00  INFO 14092 --- [locationService] [nio-9092-exec-5] c.a.l.Controller.LocationController      : Requête GET /location/1 - Récupération de la location
+2026-01-13T07:11:33.894+01:00  INFO 14092 --- [locationService] [nio-9092-exec-5] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 1
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:11:33.932+01:00  INFO 14092 --- [locationService] [nio-9092-exec-5] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 1, Ville: Casablanca
+2026-01-13T07:11:34.041+01:00  INFO 14092 --- [locationService] [nio-9092-exec-6] c.a.l.Controller.LocationController      : Requête GET /location/1 - Récupération de la location
+2026-01-13T07:11:34.043+01:00  INFO 14092 --- [locationService] [nio-9092-exec-6] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 1
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:11:34.077+01:00  INFO 14092 --- [locationService] [nio-9092-exec-6] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 1, Ville: Casablanca
+2026-01-13T07:11:34.096+01:00  INFO 14092 --- [locationService] [nio-9092-exec-7] c.a.l.Controller.LocationController      : Requête GET /location/2 - Récupération de la location
+2026-01-13T07:11:34.096+01:00  INFO 14092 --- [locationService] [nio-9092-exec-7] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 2
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:11:34.136+01:00  INFO 14092 --- [locationService] [nio-9092-exec-7] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 2, Ville: Rabat
+2026-01-13T07:11:34.250+01:00  INFO 14092 --- [locationService] [nio-9092-exec-8] c.a.l.Controller.LocationController      : Requête GET /location/1 - Récupération de la location
+2026-01-13T07:11:34.251+01:00  INFO 14092 --- [locationService] [nio-9092-exec-8] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 1
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:11:34.286+01:00  INFO 14092 --- [locationService] [nio-9092-exec-8] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 1, Ville: Casablanca
+2026-01-13T07:11:34.351+01:00  INFO 14092 --- [locationService] [nio-9092-exec-9] c.a.l.Controller.LocationController      : Requête GET /location/2 - Récupération de la location
+2026-01-13T07:11:34.351+01:00  INFO 14092 --- [locationService] [nio-9092-exec-9] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 2
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:11:34.387+01:00  INFO 14092 --- [locationService] [nio-9092-exec-9] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 2, Ville: Rabat
+2026-01-13T07:11:34.517+01:00  INFO 14092 --- [locationService] [io-9092-exec-10] c.a.l.Controller.LocationController      : Requête GET /location/1 - Récupération de la location
+2026-01-13T07:11:34.517+01:00  INFO 14092 --- [locationService] [io-9092-exec-10] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 1
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:11:34.554+01:00  INFO 14092 --- [locationService] [io-9092-exec-10] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 1, Ville: Casablanca
+2026-01-13T07:11:34.566+01:00  INFO 14092 --- [locationService] [nio-9092-exec-1] c.a.l.Controller.LocationController      : Requête GET /location/4 - Récupération de la location
+2026-01-13T07:11:34.567+01:00  INFO 14092 --- [locationService] [nio-9092-exec-1] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 4
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:11:34.583+01:00  INFO 14092 --- [locationService] [nio-9092-exec-1] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 4, Ville: Marrakech
+2026-01-13T07:11:34.644+01:00  INFO 14092 --- [locationService] [nio-9092-exec-2] c.a.l.Controller.LocationController      : Requête GET /location/1 - Récupération de la location
+2026-01-13T07:11:34.645+01:00  INFO 14092 --- [locationService] [nio-9092-exec-2] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 1
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:11:34.670+01:00  INFO 14092 --- [locationService] [nio-9092-exec-2] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 1, Ville: Casablanca
+2026-01-13T07:11:34.688+01:00  INFO 14092 --- [locationService] [nio-9092-exec-3] c.a.l.Controller.LocationController      : Requête GET /location/4 - Récupération de la location
+2026-01-13T07:11:34.688+01:00  INFO 14092 --- [locationService] [nio-9092-exec-3] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 4
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:11:34.705+01:00  INFO 14092 --- [locationService] [nio-9092-exec-3] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 4, Ville: Marrakech
+2026-01-13T07:11:34.784+01:00  INFO 14092 --- [locationService] [nio-9092-exec-4] c.a.l.Controller.LocationController      : Requête GET /location/2 - Récupération de la location
+2026-01-13T07:11:34.784+01:00  INFO 14092 --- [locationService] [nio-9092-exec-4] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 2
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:11:34.798+01:00  INFO 14092 --- [locationService] [nio-9092-exec-4] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 2, Ville: Rabat
+2026-01-13T07:11:34.844+01:00  INFO 14092 --- [locationService] [nio-9092-exec-5] c.a.l.Controller.LocationController      : Requête GET /location/1 - Récupération de la location
+2026-01-13T07:11:34.845+01:00  INFO 14092 --- [locationService] [nio-9092-exec-5] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 1
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:11:34.860+01:00  INFO 14092 --- [locationService] [nio-9092-exec-5] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 1, Ville: Casablanca
+2026-01-13T07:11:34.912+01:00  INFO 14092 --- [locationService] [nio-9092-exec-6] c.a.l.Controller.LocationController      : Requête GET /location/2 - Récupération de la location
+2026-01-13T07:11:34.913+01:00  INFO 14092 --- [locationService] [nio-9092-exec-6] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 2
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:11:34.934+01:00  INFO 14092 --- [locationService] [nio-9092-exec-6] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 2, Ville: Rabat
+2026-01-13T07:11:35.012+01:00  INFO 14092 --- [locationService] [nio-9092-exec-7] c.a.l.Controller.LocationController      : Requête GET /location/4 - Récupération de la location
+2026-01-13T07:11:35.013+01:00  INFO 14092 --- [locationService] [nio-9092-exec-7] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 4
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:11:35.035+01:00  INFO 14092 --- [locationService] [nio-9092-exec-7] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 4, Ville: Marrakech
+2026-01-13T07:11:35.072+01:00  INFO 14092 --- [locationService] [nio-9092-exec-8] c.a.l.Controller.LocationController      : Requête GET /location/2 - Récupération de la location
+2026-01-13T07:11:35.073+01:00  INFO 14092 --- [locationService] [nio-9092-exec-8] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 2
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:11:35.084+01:00  INFO 14092 --- [locationService] [nio-9092-exec-8] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 2, Ville: Rabat
+2026-01-13T07:11:35.107+01:00  INFO 14092 --- [locationService] [nio-9092-exec-9] c.a.l.Controller.LocationController      : Requête GET /location/2 - Récupération de la location
+2026-01-13T07:11:35.107+01:00  INFO 14092 --- [locationService] [nio-9092-exec-9] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 2
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:11:35.119+01:00  INFO 14092 --- [locationService] [nio-9092-exec-9] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 2, Ville: Rabat
+2026-01-13T07:14:55.155+01:00  INFO 14092 --- [locationService] [nio-9092-exec-2] c.a.l.Controller.LocationController      : Requête GET /location/2 - Récupération de la location
+2026-01-13T07:14:55.156+01:00  INFO 14092 --- [locationService] [nio-9092-exec-2] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 2
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:14:55.196+01:00  INFO 14092 --- [locationService] [nio-9092-exec-2] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 2, Ville: Rabat
+2026-01-13T07:14:55.313+01:00  INFO 14092 --- [locationService] [nio-9092-exec-3] c.a.l.Controller.LocationController      : Requête GET /location/1 - Récupération de la location
+2026-01-13T07:14:55.313+01:00  INFO 14092 --- [locationService] [nio-9092-exec-3] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 1
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:14:55.347+01:00  INFO 14092 --- [locationService] [nio-9092-exec-3] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 1, Ville: Casablanca
+2026-01-13T07:14:55.366+01:00  INFO 14092 --- [locationService] [nio-9092-exec-4] c.a.l.Controller.LocationController      : Requête GET /location/1 - Récupération de la location
+2026-01-13T07:14:55.366+01:00  INFO 14092 --- [locationService] [nio-9092-exec-4] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 1
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:14:55.401+01:00  INFO 14092 --- [locationService] [nio-9092-exec-4] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 1, Ville: Casablanca
+2026-01-13T07:14:55.507+01:00  INFO 14092 --- [locationService] [nio-9092-exec-5] c.a.l.Controller.LocationController      : Requête GET /location/1 - Récupération de la location
+2026-01-13T07:14:55.507+01:00  INFO 14092 --- [locationService] [nio-9092-exec-5] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 1
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:14:55.539+01:00  INFO 14092 --- [locationService] [nio-9092-exec-5] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 1, Ville: Casablanca
+2026-01-13T07:14:55.558+01:00  INFO 14092 --- [locationService] [nio-9092-exec-6] c.a.l.Controller.LocationController      : Requête GET /location/1 - Récupération de la location
+2026-01-13T07:14:55.558+01:00  INFO 14092 --- [locationService] [nio-9092-exec-6] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 1
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:14:55.594+01:00  INFO 14092 --- [locationService] [nio-9092-exec-6] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 1, Ville: Casablanca
+2026-01-13T07:14:55.707+01:00  INFO 14092 --- [locationService] [nio-9092-exec-7] c.a.l.Controller.LocationController      : Requête GET /location/1 - Récupération de la location
+2026-01-13T07:14:55.707+01:00  INFO 14092 --- [locationService] [nio-9092-exec-7] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 1
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:14:55.742+01:00  INFO 14092 --- [locationService] [nio-9092-exec-7] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 1, Ville: Casablanca
+2026-01-13T07:14:55.758+01:00  INFO 14092 --- [locationService] [nio-9092-exec-8] c.a.l.Controller.LocationController      : Requête GET /location/2 - Récupération de la location
+2026-01-13T07:14:55.759+01:00  INFO 14092 --- [locationService] [nio-9092-exec-8] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 2
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:14:55.792+01:00  INFO 14092 --- [locationService] [nio-9092-exec-8] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 2, Ville: Rabat
+2026-01-13T07:14:55.906+01:00  INFO 14092 --- [locationService] [nio-9092-exec-9] c.a.l.Controller.LocationController      : Requête GET /location/1 - Récupération de la location
+2026-01-13T07:14:55.907+01:00  INFO 14092 --- [locationService] [nio-9092-exec-9] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 1
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:14:55.940+01:00  INFO 14092 --- [locationService] [nio-9092-exec-9] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 1, Ville: Casablanca
+2026-01-13T07:14:55.956+01:00  INFO 14092 --- [locationService] [io-9092-exec-10] c.a.l.Controller.LocationController      : Requête GET /location/2 - Récupération de la location
+2026-01-13T07:14:55.957+01:00  INFO 14092 --- [locationService] [io-9092-exec-10] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 2
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:14:55.996+01:00  INFO 14092 --- [locationService] [io-9092-exec-10] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 2, Ville: Rabat
+2026-01-13T07:14:56.127+01:00  INFO 14092 --- [locationService] [nio-9092-exec-1] c.a.l.Controller.LocationController      : Requête GET /location/1 - Récupération de la location
+2026-01-13T07:14:56.128+01:00  INFO 14092 --- [locationService] [nio-9092-exec-1] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 1
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:14:56.223+01:00  INFO 14092 --- [locationService] [nio-9092-exec-1] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 1, Ville: Casablanca
+2026-01-13T07:14:56.244+01:00  INFO 14092 --- [locationService] [nio-9092-exec-2] c.a.l.Controller.LocationController      : Requête GET /location/4 - Récupération de la location
+2026-01-13T07:14:56.245+01:00  INFO 14092 --- [locationService] [nio-9092-exec-2] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 4
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:14:56.287+01:00  INFO 14092 --- [locationService] [nio-9092-exec-2] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 4, Ville: Marrakech
+2026-01-13T07:14:56.362+01:00  INFO 14092 --- [locationService] [nio-9092-exec-3] c.a.l.Controller.LocationController      : Requête GET /location/1 - Récupération de la location
+2026-01-13T07:14:56.363+01:00  INFO 14092 --- [locationService] [nio-9092-exec-3] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 1
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:14:56.380+01:00  INFO 14092 --- [locationService] [nio-9092-exec-3] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 1, Ville: Casablanca
+2026-01-13T07:14:56.390+01:00  INFO 14092 --- [locationService] [nio-9092-exec-4] c.a.l.Controller.LocationController      : Requête GET /location/4 - Récupération de la location
+2026-01-13T07:14:56.390+01:00  INFO 14092 --- [locationService] [nio-9092-exec-4] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 4
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:14:56.407+01:00  INFO 14092 --- [locationService] [nio-9092-exec-4] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 4, Ville: Marrakech
+2026-01-13T07:14:56.463+01:00  INFO 14092 --- [locationService] [nio-9092-exec-5] c.a.l.Controller.LocationController      : Requête GET /location/2 - Récupération de la location
+2026-01-13T07:14:56.463+01:00  INFO 14092 --- [locationService] [nio-9092-exec-5] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 2
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:14:56.478+01:00  INFO 14092 --- [locationService] [nio-9092-exec-5] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 2, Ville: Rabat
+2026-01-13T07:14:56.501+01:00  INFO 14092 --- [locationService] [nio-9092-exec-6] c.a.l.Controller.LocationController      : Requête GET /location/1 - Récupération de la location
+2026-01-13T07:14:56.501+01:00  INFO 14092 --- [locationService] [nio-9092-exec-6] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 1
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:14:56.511+01:00  INFO 14092 --- [locationService] [nio-9092-exec-6] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 1, Ville: Casablanca
+2026-01-13T07:14:56.542+01:00  INFO 14092 --- [locationService] [nio-9092-exec-7] c.a.l.Controller.LocationController      : Requête GET /location/2 - Récupération de la location
+2026-01-13T07:14:56.543+01:00  INFO 14092 --- [locationService] [nio-9092-exec-7] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 2
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:14:56.553+01:00  INFO 14092 --- [locationService] [nio-9092-exec-7] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 2, Ville: Rabat
+2026-01-13T07:14:56.584+01:00  INFO 14092 --- [locationService] [nio-9092-exec-8] c.a.l.Controller.LocationController      : Requête GET /location/4 - Récupération de la location
+2026-01-13T07:14:56.584+01:00  INFO 14092 --- [locationService] [nio-9092-exec-8] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 4
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:14:56.611+01:00  INFO 14092 --- [locationService] [nio-9092-exec-8] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 4, Ville: Marrakech
+2026-01-13T07:14:56.696+01:00  INFO 14092 --- [locationService] [nio-9092-exec-9] c.a.l.Controller.LocationController      : Requête GET /location/2 - Récupération de la location
+2026-01-13T07:14:56.696+01:00  INFO 14092 --- [locationService] [nio-9092-exec-9] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 2
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:14:56.733+01:00  INFO 14092 --- [locationService] [nio-9092-exec-9] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 2, Ville: Rabat
+2026-01-13T07:14:56.791+01:00  INFO 14092 --- [locationService] [io-9092-exec-10] c.a.l.Controller.LocationController      : Requête GET /location/2 - Récupération de la location
+2026-01-13T07:14:56.791+01:00  INFO 14092 --- [locationService] [io-9092-exec-10] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 2
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:14:56.819+01:00  INFO 14092 --- [locationService] [io-9092-exec-10] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 2, Ville: Rabat
+2026-01-13T07:16:18.703+01:00  INFO 14092 --- [locationService] [nio-9092-exec-3] c.a.l.Controller.LocationController      : Requête GET /location/2 - Récupération de la location
+2026-01-13T07:16:18.704+01:00  INFO 14092 --- [locationService] [nio-9092-exec-3] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 2
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:16:18.741+01:00  INFO 14092 --- [locationService] [nio-9092-exec-3] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 2, Ville: Rabat
+2026-01-13T07:16:18.852+01:00  INFO 14092 --- [locationService] [nio-9092-exec-4] c.a.l.Controller.LocationController      : Requête GET /location/1 - Récupération de la location
+2026-01-13T07:16:18.853+01:00  INFO 14092 --- [locationService] [nio-9092-exec-4] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 1
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:16:18.890+01:00  INFO 14092 --- [locationService] [nio-9092-exec-4] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 1, Ville: Casablanca
+2026-01-13T07:16:18.908+01:00  INFO 14092 --- [locationService] [nio-9092-exec-5] c.a.l.Controller.LocationController      : Requête GET /location/1 - Récupération de la location
+2026-01-13T07:16:18.908+01:00  INFO 14092 --- [locationService] [nio-9092-exec-5] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 1
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:16:18.944+01:00  INFO 14092 --- [locationService] [nio-9092-exec-5] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 1, Ville: Casablanca
+2026-01-13T07:16:19.039+01:00  INFO 14092 --- [locationService] [nio-9092-exec-6] c.a.l.Controller.LocationController      : Requête GET /location/1 - Récupération de la location
+2026-01-13T07:16:19.040+01:00  INFO 14092 --- [locationService] [nio-9092-exec-6] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 1
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:16:19.071+01:00  INFO 14092 --- [locationService] [nio-9092-exec-6] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 1, Ville: Casablanca
+2026-01-13T07:16:19.086+01:00  INFO 14092 --- [locationService] [nio-9092-exec-7] c.a.l.Controller.LocationController      : Requête GET /location/1 - Récupération de la location
+2026-01-13T07:16:19.086+01:00  INFO 14092 --- [locationService] [nio-9092-exec-7] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 1
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:16:19.122+01:00  INFO 14092 --- [locationService] [nio-9092-exec-7] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 1, Ville: Casablanca
+2026-01-13T07:16:19.229+01:00  INFO 14092 --- [locationService] [nio-9092-exec-8] c.a.l.Controller.LocationController      : Requête GET /location/1 - Récupération de la location
+2026-01-13T07:16:19.230+01:00  INFO 14092 --- [locationService] [nio-9092-exec-8] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 1
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:16:19.288+01:00  INFO 14092 --- [locationService] [nio-9092-exec-8] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 1, Ville: Casablanca
+2026-01-13T07:16:19.314+01:00  INFO 14092 --- [locationService] [nio-9092-exec-9] c.a.l.Controller.LocationController      : Requête GET /location/2 - Récupération de la location
+2026-01-13T07:16:19.314+01:00  INFO 14092 --- [locationService] [nio-9092-exec-9] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 2
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:16:19.331+01:00  INFO 14092 --- [locationService] [nio-9092-exec-9] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 2, Ville: Rabat
+2026-01-13T07:16:19.376+01:00  INFO 14092 --- [locationService] [io-9092-exec-10] c.a.l.Controller.LocationController      : Requête GET /location/1 - Récupération de la location
+2026-01-13T07:16:19.376+01:00  INFO 14092 --- [locationService] [io-9092-exec-10] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 1
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:16:19.388+01:00  INFO 14092 --- [locationService] [io-9092-exec-10] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 1, Ville: Casablanca
+2026-01-13T07:16:19.395+01:00  INFO 14092 --- [locationService] [nio-9092-exec-1] c.a.l.Controller.LocationController      : Requête GET /location/2 - Récupération de la location
+2026-01-13T07:16:19.395+01:00  INFO 14092 --- [locationService] [nio-9092-exec-1] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 2
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:16:19.408+01:00  INFO 14092 --- [locationService] [nio-9092-exec-1] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 2, Ville: Rabat
+2026-01-13T07:16:19.447+01:00  INFO 14092 --- [locationService] [nio-9092-exec-2] c.a.l.Controller.LocationController      : Requête GET /location/1 - Récupération de la location
+2026-01-13T07:16:19.448+01:00  INFO 14092 --- [locationService] [nio-9092-exec-2] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 1
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:16:19.462+01:00  INFO 14092 --- [locationService] [nio-9092-exec-2] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 1, Ville: Casablanca
+2026-01-13T07:16:19.471+01:00  INFO 14092 --- [locationService] [nio-9092-exec-3] c.a.l.Controller.LocationController      : Requête GET /location/4 - Récupération de la location
+2026-01-13T07:16:19.471+01:00  INFO 14092 --- [locationService] [nio-9092-exec-3] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 4
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:16:19.488+01:00  INFO 14092 --- [locationService] [nio-9092-exec-3] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 4, Ville: Marrakech
+2026-01-13T07:16:19.535+01:00  INFO 14092 --- [locationService] [nio-9092-exec-4] c.a.l.Controller.LocationController      : Requête GET /location/1 - Récupération de la location
+2026-01-13T07:16:19.535+01:00  INFO 14092 --- [locationService] [nio-9092-exec-4] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 1
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:16:19.551+01:00  INFO 14092 --- [locationService] [nio-9092-exec-4] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 1, Ville: Casablanca
+2026-01-13T07:16:19.560+01:00  INFO 14092 --- [locationService] [nio-9092-exec-5] c.a.l.Controller.LocationController      : Requête GET /location/4 - Récupération de la location
+2026-01-13T07:16:19.560+01:00  INFO 14092 --- [locationService] [nio-9092-exec-5] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 4
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:16:19.576+01:00  INFO 14092 --- [locationService] [nio-9092-exec-5] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 4, Ville: Marrakech
+2026-01-13T07:16:19.626+01:00  INFO 14092 --- [locationService] [nio-9092-exec-6] c.a.l.Controller.LocationController      : Requête GET /location/2 - Récupération de la location
+2026-01-13T07:16:19.626+01:00  INFO 14092 --- [locationService] [nio-9092-exec-6] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 2
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:16:19.641+01:00  INFO 14092 --- [locationService] [nio-9092-exec-6] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 2, Ville: Rabat
+2026-01-13T07:16:19.675+01:00  INFO 14092 --- [locationService] [nio-9092-exec-7] c.a.l.Controller.LocationController      : Requête GET /location/1 - Récupération de la location
+2026-01-13T07:16:19.675+01:00  INFO 14092 --- [locationService] [nio-9092-exec-7] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 1
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:16:19.690+01:00  INFO 14092 --- [locationService] [nio-9092-exec-7] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 1, Ville: Casablanca
+2026-01-13T07:16:19.738+01:00  INFO 14092 --- [locationService] [nio-9092-exec-8] c.a.l.Controller.LocationController      : Requête GET /location/2 - Récupération de la location
+2026-01-13T07:16:19.738+01:00  INFO 14092 --- [locationService] [nio-9092-exec-8] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 2
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:16:19.752+01:00  INFO 14092 --- [locationService] [nio-9092-exec-8] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 2, Ville: Rabat
+2026-01-13T07:16:19.787+01:00  INFO 14092 --- [locationService] [nio-9092-exec-9] c.a.l.Controller.LocationController      : Requête GET /location/4 - Récupération de la location
+2026-01-13T07:16:19.788+01:00  INFO 14092 --- [locationService] [nio-9092-exec-9] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 4
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:16:19.805+01:00  INFO 14092 --- [locationService] [nio-9092-exec-9] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 4, Ville: Marrakech
+2026-01-13T07:16:19.851+01:00  INFO 14092 --- [locationService] [io-9092-exec-10] c.a.l.Controller.LocationController      : Requête GET /location/2 - Récupération de la location
+2026-01-13T07:16:19.851+01:00  INFO 14092 --- [locationService] [io-9092-exec-10] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 2
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:16:19.880+01:00  INFO 14092 --- [locationService] [io-9092-exec-10] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 2, Ville: Rabat
+2026-01-13T07:16:19.939+01:00  INFO 14092 --- [locationService] [nio-9092-exec-1] c.a.l.Controller.LocationController      : Requête GET /location/2 - Récupération de la location
+2026-01-13T07:16:19.940+01:00  INFO 14092 --- [locationService] [nio-9092-exec-1] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 2
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:16:19.972+01:00  INFO 14092 --- [locationService] [nio-9092-exec-1] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 2, Ville: Rabat
+2026-01-13T07:18:21.564+01:00  INFO 14092 --- [locationService] [nio-9092-exec-4] c.a.l.Controller.LocationController      : Requête GET /location/1 - Récupération de la location
+2026-01-13T07:18:21.564+01:00  INFO 14092 --- [locationService] [nio-9092-exec-4] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 1
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:18:21.587+01:00  INFO 14092 --- [locationService] [nio-9092-exec-4] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 1, Ville: Casablanca
+2026-01-13T07:18:44.181+01:00  INFO 14092 --- [locationService] [nio-9092-exec-5] c.a.l.Controller.LocationController      : Requête GET /location/1 - Récupération de la location
+2026-01-13T07:18:44.181+01:00  INFO 14092 --- [locationService] [nio-9092-exec-5] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 1
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:18:44.221+01:00  INFO 14092 --- [locationService] [nio-9092-exec-5] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 1, Ville: Casablanca
+2026-01-13T07:18:49.587+01:00  INFO 14092 --- [locationService] [nio-9092-exec-6] c.a.l.Controller.LocationController      : Requête GET /location/2 - Récupération de la location
+2026-01-13T07:18:49.588+01:00  INFO 14092 --- [locationService] [nio-9092-exec-6] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 2
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:18:49.630+01:00  INFO 14092 --- [locationService] [nio-9092-exec-6] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 2, Ville: Rabat
+2026-01-13T07:18:49.754+01:00  INFO 14092 --- [locationService] [nio-9092-exec-7] c.a.l.Controller.LocationController      : Requête GET /location/1 - Récupération de la location
+2026-01-13T07:18:49.754+01:00  INFO 14092 --- [locationService] [nio-9092-exec-7] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 1
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:18:49.788+01:00  INFO 14092 --- [locationService] [nio-9092-exec-7] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 1, Ville: Casablanca
+2026-01-13T07:18:49.806+01:00  INFO 14092 --- [locationService] [nio-9092-exec-8] c.a.l.Controller.LocationController      : Requête GET /location/1 - Récupération de la location
+2026-01-13T07:18:49.806+01:00  INFO 14092 --- [locationService] [nio-9092-exec-8] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 1
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:18:49.839+01:00  INFO 14092 --- [locationService] [nio-9092-exec-8] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 1, Ville: Casablanca
+2026-01-13T07:18:49.939+01:00  INFO 14092 --- [locationService] [nio-9092-exec-9] c.a.l.Controller.LocationController      : Requête GET /location/1 - Récupération de la location
+2026-01-13T07:18:49.940+01:00  INFO 14092 --- [locationService] [nio-9092-exec-9] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 1
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:18:49.977+01:00  INFO 14092 --- [locationService] [nio-9092-exec-9] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 1, Ville: Casablanca
+2026-01-13T07:18:50.000+01:00  INFO 14092 --- [locationService] [io-9092-exec-10] c.a.l.Controller.LocationController      : Requête GET /location/1 - Récupération de la location
+2026-01-13T07:18:50.001+01:00  INFO 14092 --- [locationService] [io-9092-exec-10] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 1
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:18:50.045+01:00  INFO 14092 --- [locationService] [io-9092-exec-10] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 1, Ville: Casablanca
+2026-01-13T07:18:50.144+01:00  INFO 14092 --- [locationService] [nio-9092-exec-1] c.a.l.Controller.LocationController      : Requête GET /location/1 - Récupération de la location
+2026-01-13T07:18:50.145+01:00  INFO 14092 --- [locationService] [nio-9092-exec-1] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 1
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:18:50.178+01:00  INFO 14092 --- [locationService] [nio-9092-exec-1] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 1, Ville: Casablanca
+2026-01-13T07:18:50.195+01:00  INFO 14092 --- [locationService] [nio-9092-exec-2] c.a.l.Controller.LocationController      : Requête GET /location/2 - Récupération de la location
+2026-01-13T07:18:50.196+01:00  INFO 14092 --- [locationService] [nio-9092-exec-2] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 2
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:18:50.237+01:00  INFO 14092 --- [locationService] [nio-9092-exec-2] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 2, Ville: Rabat
+2026-01-13T07:18:50.346+01:00  INFO 14092 --- [locationService] [nio-9092-exec-3] c.a.l.Controller.LocationController      : Requête GET /location/1 - Récupération de la location
+2026-01-13T07:18:50.347+01:00  INFO 14092 --- [locationService] [nio-9092-exec-3] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 1
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:18:50.384+01:00  INFO 14092 --- [locationService] [nio-9092-exec-3] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 1, Ville: Casablanca
+2026-01-13T07:18:50.401+01:00  INFO 14092 --- [locationService] [nio-9092-exec-4] c.a.l.Controller.LocationController      : Requête GET /location/2 - Récupération de la location
+2026-01-13T07:18:50.402+01:00  INFO 14092 --- [locationService] [nio-9092-exec-4] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 2
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:18:50.444+01:00  INFO 14092 --- [locationService] [nio-9092-exec-4] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 2, Ville: Rabat
+2026-01-13T07:18:50.546+01:00  INFO 14092 --- [locationService] [nio-9092-exec-5] c.a.l.Controller.LocationController      : Requête GET /location/1 - Récupération de la location
+2026-01-13T07:18:50.546+01:00  INFO 14092 --- [locationService] [nio-9092-exec-5] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 1
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:18:50.574+01:00  INFO 14092 --- [locationService] [nio-9092-exec-5] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 1, Ville: Casablanca
+2026-01-13T07:18:50.587+01:00  INFO 14092 --- [locationService] [nio-9092-exec-6] c.a.l.Controller.LocationController      : Requête GET /location/4 - Récupération de la location
+2026-01-13T07:18:50.588+01:00  INFO 14092 --- [locationService] [nio-9092-exec-6] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 4
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:18:50.619+01:00  INFO 14092 --- [locationService] [nio-9092-exec-6] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 4, Ville: Marrakech
+2026-01-13T07:18:50.723+01:00  INFO 14092 --- [locationService] [nio-9092-exec-7] c.a.l.Controller.LocationController      : Requête GET /location/1 - Récupération de la location
+2026-01-13T07:18:50.723+01:00  INFO 14092 --- [locationService] [nio-9092-exec-7] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 1
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:18:50.762+01:00  INFO 14092 --- [locationService] [nio-9092-exec-7] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 1, Ville: Casablanca
+2026-01-13T07:18:50.777+01:00  INFO 14092 --- [locationService] [nio-9092-exec-8] c.a.l.Controller.LocationController      : Requête GET /location/4 - Récupération de la location
+2026-01-13T07:18:50.777+01:00  INFO 14092 --- [locationService] [nio-9092-exec-8] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 4
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:18:50.809+01:00  INFO 14092 --- [locationService] [nio-9092-exec-8] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 4, Ville: Marrakech
+2026-01-13T07:18:50.898+01:00  INFO 14092 --- [locationService] [nio-9092-exec-9] c.a.l.Controller.LocationController      : Requête GET /location/2 - Récupération de la location
+2026-01-13T07:18:50.898+01:00  INFO 14092 --- [locationService] [nio-9092-exec-9] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 2
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:18:50.924+01:00  INFO 14092 --- [locationService] [nio-9092-exec-9] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 2, Ville: Rabat
+2026-01-13T07:18:50.991+01:00  INFO 14092 --- [locationService] [io-9092-exec-10] c.a.l.Controller.LocationController      : Requête GET /location/1 - Récupération de la location
+2026-01-13T07:18:50.991+01:00  INFO 14092 --- [locationService] [io-9092-exec-10] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 1
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:18:51.026+01:00  INFO 14092 --- [locationService] [io-9092-exec-10] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 1, Ville: Casablanca
+2026-01-13T07:18:51.118+01:00  INFO 14092 --- [locationService] [nio-9092-exec-1] c.a.l.Controller.LocationController      : Requête GET /location/2 - Récupération de la location
+2026-01-13T07:18:51.119+01:00  INFO 14092 --- [locationService] [nio-9092-exec-1] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 2
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:18:51.154+01:00  INFO 14092 --- [locationService] [nio-9092-exec-1] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 2, Ville: Rabat
+2026-01-13T07:18:51.207+01:00  INFO 14092 --- [locationService] [nio-9092-exec-2] c.a.l.Controller.LocationController      : Requête GET /location/4 - Récupération de la location
+2026-01-13T07:18:51.208+01:00  INFO 14092 --- [locationService] [nio-9092-exec-2] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 4
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:18:51.233+01:00  INFO 14092 --- [locationService] [nio-9092-exec-2] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 4, Ville: Marrakech
+2026-01-13T07:18:51.313+01:00  INFO 14092 --- [locationService] [nio-9092-exec-3] c.a.l.Controller.LocationController      : Requête GET /location/2 - Récupération de la location
+2026-01-13T07:18:51.314+01:00  INFO 14092 --- [locationService] [nio-9092-exec-3] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 2
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:18:51.340+01:00  INFO 14092 --- [locationService] [nio-9092-exec-3] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 2, Ville: Rabat
+2026-01-13T07:18:51.390+01:00  INFO 14092 --- [locationService] [nio-9092-exec-4] c.a.l.Controller.LocationController      : Requête GET /location/2 - Récupération de la location
+2026-01-13T07:18:51.390+01:00  INFO 14092 --- [locationService] [nio-9092-exec-4] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 2
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:18:51.425+01:00  INFO 14092 --- [locationService] [nio-9092-exec-4] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 2, Ville: Rabat
+2026-01-13T07:19:14.278+01:00  INFO 14092 --- [locationService] [nio-9092-exec-5] c.a.l.Controller.LocationController      : Requête GET /location/1 - Récupération de la location
+2026-01-13T07:19:14.278+01:00  INFO 14092 --- [locationService] [nio-9092-exec-5] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 1
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:19:14.321+01:00  INFO 14092 --- [locationService] [nio-9092-exec-5] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 1, Ville: Casablanca
+2026-01-13T07:19:36.708+01:00  INFO 14092 --- [locationService] [nio-9092-exec-6] c.a.l.Controller.LocationController      : Requête GET /location/2 - Récupération de la location
+2026-01-13T07:19:36.708+01:00  INFO 14092 --- [locationService] [nio-9092-exec-6] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 2
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:19:36.728+01:00  INFO 14092 --- [locationService] [nio-9092-exec-6] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 2, Ville: Rabat
+2026-01-13T07:19:44.726+01:00  INFO 14092 --- [locationService] [nio-9092-exec-7] c.a.l.Controller.LocationController      : Requête GET /location/1 - Récupération de la location
+2026-01-13T07:19:44.726+01:00  INFO 14092 --- [locationService] [nio-9092-exec-7] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 1
+2026-01-13T07:19:44.734+01:00  INFO 14092 --- [locationService] [nio-9092-exec-8] c.a.l.Controller.LocationController      : Requête GET /location/1 - Récupération de la location
+2026-01-13T07:19:44.734+01:00  INFO 14092 --- [locationService] [nio-9092-exec-8] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 1
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:19:44.755+01:00  INFO 14092 --- [locationService] [nio-9092-exec-7] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 1, Ville: Casablanca
+2026-01-13T07:19:44.765+01:00  INFO 14092 --- [locationService] [nio-9092-exec-8] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 1, Ville: Casablanca
+2026-01-13T07:19:44.770+01:00  INFO 14092 --- [locationService] [nio-9092-exec-9] c.a.l.Controller.LocationController      : Requête GET /location/4 - Récupération de la location
+2026-01-13T07:19:44.770+01:00  INFO 14092 --- [locationService] [nio-9092-exec-9] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 4
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:19:44.782+01:00  INFO 14092 --- [locationService] [io-9092-exec-10] c.a.l.Controller.LocationController      : Requête GET /location/4 - Récupération de la location
+2026-01-13T07:19:44.782+01:00  INFO 14092 --- [locationService] [io-9092-exec-10] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 4
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:19:44.799+01:00  INFO 14092 --- [locationService] [nio-9092-exec-9] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 4, Ville: Marrakech
+2026-01-13T07:19:44.810+01:00  INFO 14092 --- [locationService] [io-9092-exec-10] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 4, Ville: Marrakech
+2026-01-13T07:19:44.895+01:00  INFO 14092 --- [locationService] [nio-9092-exec-1] c.a.l.Controller.LocationController      : Requête GET /location/2 - Récupération de la location
+2026-01-13T07:19:44.895+01:00  INFO 14092 --- [locationService] [nio-9092-exec-1] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 2
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:19:44.926+01:00  INFO 14092 --- [locationService] [nio-9092-exec-2] c.a.l.Controller.LocationController      : Requête GET /location/2 - Récupération de la location
+2026-01-13T07:19:44.926+01:00  INFO 14092 --- [locationService] [nio-9092-exec-2] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 2
+2026-01-13T07:19:44.942+01:00  INFO 14092 --- [locationService] [nio-9092-exec-1] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 2, Ville: Rabat
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:19:44.962+01:00  INFO 14092 --- [locationService] [nio-9092-exec-2] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 2, Ville: Rabat
+2026-01-13T07:19:44.981+01:00  INFO 14092 --- [locationService] [nio-9092-exec-3] c.a.l.Controller.LocationController      : Requête GET /location/1 - Récupération de la location
+2026-01-13T07:19:44.981+01:00  INFO 14092 --- [locationService] [nio-9092-exec-3] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 1
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:19:44.990+01:00  INFO 14092 --- [locationService] [nio-9092-exec-4] c.a.l.Controller.LocationController      : Requête GET /location/1 - Récupération de la location
+2026-01-13T07:19:44.990+01:00  INFO 14092 --- [locationService] [nio-9092-exec-4] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 1
+2026-01-13T07:19:44.994+01:00  INFO 14092 --- [locationService] [nio-9092-exec-3] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 1, Ville: Casablanca
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:19:45.004+01:00  INFO 14092 --- [locationService] [nio-9092-exec-4] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 1, Ville: Casablanca
+2026-01-13T07:19:45.034+01:00  INFO 14092 --- [locationService] [nio-9092-exec-5] c.a.l.Controller.LocationController      : Requête GET /location/2 - Récupération de la location
+2026-01-13T07:19:45.034+01:00  INFO 14092 --- [locationService] [nio-9092-exec-5] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 2
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:19:45.045+01:00  INFO 14092 --- [locationService] [nio-9092-exec-5] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 2, Ville: Rabat
+2026-01-13T07:19:45.066+01:00  INFO 14092 --- [locationService] [nio-9092-exec-6] c.a.l.Controller.LocationController      : Requête GET /location/4 - Récupération de la location
+2026-01-13T07:19:45.066+01:00  INFO 14092 --- [locationService] [nio-9092-exec-6] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 4
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:19:45.077+01:00  INFO 14092 --- [locationService] [nio-9092-exec-6] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 4, Ville: Marrakech
+2026-01-13T07:19:45.087+01:00  INFO 14092 --- [locationService] [nio-9092-exec-7] c.a.l.Controller.LocationController      : Requête GET /location/2 - Récupération de la location
+2026-01-13T07:19:45.087+01:00  INFO 14092 --- [locationService] [nio-9092-exec-7] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 2
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:19:45.100+01:00  INFO 14092 --- [locationService] [nio-9092-exec-7] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 2, Ville: Rabat
+2026-01-13T07:19:45.113+01:00  INFO 14092 --- [locationService] [nio-9092-exec-8] c.a.l.Controller.LocationController      : Requête GET /location/2 - Récupération de la location
+2026-01-13T07:19:45.113+01:00  INFO 14092 --- [locationService] [nio-9092-exec-8] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 2
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:19:45.124+01:00  INFO 14092 --- [locationService] [nio-9092-exec-9] c.a.l.Controller.LocationController      : Requête GET /location/4 - Récupération de la location
+2026-01-13T07:19:45.125+01:00  INFO 14092 --- [locationService] [nio-9092-exec-9] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 4
+2026-01-13T07:19:45.125+01:00  INFO 14092 --- [locationService] [nio-9092-exec-8] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 2, Ville: Rabat
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:19:45.136+01:00  INFO 14092 --- [locationService] [nio-9092-exec-9] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 4, Ville: Marrakech
+2026-01-13T07:19:45.148+01:00  INFO 14092 --- [locationService] [io-9092-exec-10] c.a.l.Controller.LocationController      : Requête GET /location/2 - Récupération de la location
+2026-01-13T07:19:45.149+01:00  INFO 14092 --- [locationService] [io-9092-exec-10] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 2
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:19:45.161+01:00  INFO 14092 --- [locationService] [io-9092-exec-10] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 2, Ville: Rabat
+2026-01-13T07:19:45.172+01:00  INFO 14092 --- [locationService] [nio-9092-exec-1] c.a.l.Controller.LocationController      : Requête GET /location/2 - Récupération de la location
+2026-01-13T07:19:45.172+01:00  INFO 14092 --- [locationService] [nio-9092-exec-1] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 2
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:19:45.185+01:00  INFO 14092 --- [locationService] [nio-9092-exec-1] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 2, Ville: Rabat
+2026-01-13T07:19:45.208+01:00  INFO 14092 --- [locationService] [nio-9092-exec-2] c.a.l.Controller.LocationController      : Requête GET /location/2 - Récupération de la location
+2026-01-13T07:19:45.208+01:00  INFO 14092 --- [locationService] [nio-9092-exec-2] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 2
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:19:45.222+01:00  INFO 14092 --- [locationService] [nio-9092-exec-2] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 2, Ville: Rabat
+2026-01-13T07:19:47.783+01:00  INFO 14092 --- [locationService] [nio-9092-exec-3] c.a.l.Controller.LocationController      : Requête GET /location/2 - Récupération de la location
+2026-01-13T07:19:47.783+01:00  INFO 14092 --- [locationService] [nio-9092-exec-3] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 2
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:19:47.800+01:00  INFO 14092 --- [locationService] [nio-9092-exec-3] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 2, Ville: Rabat
+2026-01-13T07:19:47.920+01:00  INFO 14092 --- [locationService] [nio-9092-exec-4] c.a.l.Controller.LocationController      : Requête GET /location/1 - Récupération de la location
+2026-01-13T07:19:47.921+01:00  INFO 14092 --- [locationService] [nio-9092-exec-4] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 1
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:19:47.939+01:00  INFO 14092 --- [locationService] [nio-9092-exec-4] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 1, Ville: Casablanca
+2026-01-13T07:19:48.020+01:00  INFO 14092 --- [locationService] [nio-9092-exec-5] c.a.l.Controller.LocationController      : Requête GET /location/1 - Récupération de la location
+2026-01-13T07:19:48.021+01:00  INFO 14092 --- [locationService] [nio-9092-exec-5] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 1
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:19:48.036+01:00  INFO 14092 --- [locationService] [nio-9092-exec-5] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 1, Ville: Casablanca
+2026-01-13T07:19:48.083+01:00  INFO 14092 --- [locationService] [nio-9092-exec-6] c.a.l.Controller.LocationController      : Requête GET /location/1 - Récupération de la location
+2026-01-13T07:19:48.083+01:00  INFO 14092 --- [locationService] [nio-9092-exec-6] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 1
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:19:48.098+01:00  INFO 14092 --- [locationService] [nio-9092-exec-6] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 1, Ville: Casablanca
+2026-01-13T07:19:48.104+01:00  INFO 14092 --- [locationService] [nio-9092-exec-7] c.a.l.Controller.LocationController      : Requête GET /location/4 - Récupération de la location
+2026-01-13T07:19:48.105+01:00  INFO 14092 --- [locationService] [nio-9092-exec-7] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 4
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:19:48.121+01:00  INFO 14092 --- [locationService] [nio-9092-exec-7] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 4, Ville: Marrakech
+2026-01-13T07:19:48.173+01:00  INFO 14092 --- [locationService] [nio-9092-exec-8] c.a.l.Controller.LocationController      : Requête GET /location/1 - Récupération de la location
+2026-01-13T07:19:48.173+01:00  INFO 14092 --- [locationService] [nio-9092-exec-8] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 1
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:19:48.189+01:00  INFO 14092 --- [locationService] [nio-9092-exec-8] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 1, Ville: Casablanca
+2026-01-13T07:19:48.252+01:00  INFO 14092 --- [locationService] [nio-9092-exec-9] c.a.l.Controller.LocationController      : Requête GET /location/1 - Récupération de la location
+2026-01-13T07:19:48.252+01:00  INFO 14092 --- [locationService] [nio-9092-exec-9] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 1
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:19:48.268+01:00  INFO 14092 --- [locationService] [nio-9092-exec-9] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 1, Ville: Casablanca
+2026-01-13T07:19:52.309+01:00  INFO 14092 --- [locationService] [io-9092-exec-10] c.a.l.Controller.LocationController      : Requête GET /location/2 - Récupération de la location
+2026-01-13T07:19:52.309+01:00  INFO 14092 --- [locationService] [io-9092-exec-10] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 2
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:19:52.342+01:00  INFO 14092 --- [locationService] [io-9092-exec-10] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 2, Ville: Rabat
+2026-01-13T07:19:52.446+01:00  INFO 14092 --- [locationService] [nio-9092-exec-1] c.a.l.Controller.LocationController      : Requête GET /location/1 - Récupération de la location
+2026-01-13T07:19:52.447+01:00  INFO 14092 --- [locationService] [nio-9092-exec-1] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 1
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:19:52.478+01:00  INFO 14092 --- [locationService] [nio-9092-exec-1] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 1, Ville: Casablanca
+2026-01-13T07:19:52.624+01:00  INFO 14092 --- [locationService] [nio-9092-exec-2] c.a.l.Controller.LocationController      : Requête GET /location/1 - Récupération de la location
+2026-01-13T07:19:52.624+01:00  INFO 14092 --- [locationService] [nio-9092-exec-2] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 1
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:19:52.660+01:00  INFO 14092 --- [locationService] [nio-9092-exec-2] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 1, Ville: Casablanca
+2026-01-13T07:19:52.775+01:00  INFO 14092 --- [locationService] [nio-9092-exec-3] c.a.l.Controller.LocationController      : Requête GET /location/1 - Récupération de la location
+2026-01-13T07:19:52.776+01:00  INFO 14092 --- [locationService] [nio-9092-exec-3] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 1
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:19:52.810+01:00  INFO 14092 --- [locationService] [nio-9092-exec-3] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 1, Ville: Casablanca
+2026-01-13T07:19:52.824+01:00  INFO 14092 --- [locationService] [nio-9092-exec-4] c.a.l.Controller.LocationController      : Requête GET /location/4 - Récupération de la location
+2026-01-13T07:19:52.824+01:00  INFO 14092 --- [locationService] [nio-9092-exec-4] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 4
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:19:52.856+01:00  INFO 14092 --- [locationService] [nio-9092-exec-4] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 4, Ville: Marrakech
+2026-01-13T07:19:52.951+01:00  INFO 14092 --- [locationService] [nio-9092-exec-5] c.a.l.Controller.LocationController      : Requête GET /location/1 - Récupération de la location
+2026-01-13T07:19:52.951+01:00  INFO 14092 --- [locationService] [nio-9092-exec-5] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 1
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:19:52.984+01:00  INFO 14092 --- [locationService] [nio-9092-exec-5] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 1, Ville: Casablanca
+2026-01-13T07:19:53.153+01:00  INFO 14092 --- [locationService] [nio-9092-exec-6] c.a.l.Controller.LocationController      : Requête GET /location/1 - Récupération de la location
+2026-01-13T07:19:53.154+01:00  INFO 14092 --- [locationService] [nio-9092-exec-6] c.a.l.Service.LocationService            : Récupération de la location avec l'ID: 1
+Hibernate: select l1_0.id,l1_0.ville from location l1_0 where l1_0.id=?
+2026-01-13T07:19:53.184+01:00  INFO 14092 --- [locationService] [nio-9092-exec-6] c.a.l.Service.LocationService            : Location récupérée avec succès - ID: 1, Ville: Casablanca
+2026-01-13T07:19:55.801+01:00  INFO 14092 --- [locationService] [nio-9092-exec-7] c.a.l.Controller.LocationController      : Requête GET /location - Récupération de toutes les locations
+2026-01-13T07:19:55.802+01:00  INFO 14092 --- [locationService] [nio-9092-exec-7] c.a.l.Service.LocationService            : Récupération de toutes les locations
+Hibernate: select l1_0.id,l1_0.ville from location l1_0
+2026-01-13T07:19:56.271+01:00  INFO 14092 --- [locationService] [nio-9092-exec-7] c.a.l.Service.LocationService            : Récupération réussie de 7 locations

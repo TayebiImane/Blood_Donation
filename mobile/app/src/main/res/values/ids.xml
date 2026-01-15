@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="donorSignupFragment" type="id"/>
+    <item name="hospitalDashboardFragment" type="id"/>
+    <item name="hospitalProfileFragment" type="id"/>
+    <item name="loginFragment" type="id"/>
+    <item name="hospitalSignupFragment" type="id"/>
+    <item name="forgotPasswordFragment" type="id"/>
+    <item name="authRedirectFragment" type="id"/>
+    <item name="navigation_home" type="id"/>
+    <item name="navigation_dashboard" type="id"/>
+    <item name="navigation_search" type="id"/>
+    <item name="navigation_profile" type="id"/>
+</resources>
